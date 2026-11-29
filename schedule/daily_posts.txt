@@ -413,19 +413,19 @@ https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@9fa882cfc98c6dc57105fb
 #누비다AI미래교육연구소 #청소년센터 #도서관프로그램 #진로교육 #지역아동센터 #메이커교육 #AI교육 #부산교육
 
 === 12/3(목) 릴스 ===
-영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_wonjang_1203.mp4
-커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_wonjang_1203_cover.jpg
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1be03627dd6be94385cc0570dd3253e84937fa72/reels/edu_parent_01.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1be03627dd6be94385cc0570dd3253e84937fa72/reels/edu_parent_01_cover.jpg
 ---
-코딩을 몰라도 이 수업을 열 수 있을까요? 🤔
+초등 코딩, 화면 속 블록만 하고 있진 않나요? 🧩
 
-네, 순서만 알면 됩니다.
-STEP 1 원장님 연수(온·오프라인)
-STEP 2 차시별 수업안과 교구로 바로 수업
-STEP 3 출결·포트폴리오는 운영 플랫폼에서
+누비다 수업은 이렇게 진행돼요
+✔ 나무 조각을 직접 조립하고
+✔ 코딩으로 작품을 움직이고
+✔ 끝까지 완성해 집에 가져가요
 
-가장 걱정되는 단계는 몇 번인가요? 댓글로 남겨 주세요.
+가까운 수업 장소가 궁금하시면 카카오톡 '누비다플랫폼'으로 물어봐 주세요 👇
 
-#누비다AI미래교육센터 #공부방창업 #학원창업 #AI교육 #메이커교육
+#누비다AI미래교육연구소 #초등코딩 #메이커교육 #AI교육 #초등학부모 #부산맘
 
 === 12/4(금) 1장 ===
 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@9fa882cfc98c6dc57105fb67f5cb404185129637/daily/g1204.jpg
@@ -526,8 +526,8 @@ https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@9fa882cfc98c6dc57105fb
 #누비다AI미래교육연구소 #늘봄학교 #방과후 #진로체험 #동아리 #메이커교육 #AI교육 #부산교육
 
 === 12/10(목) 릴스 ===
-영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_winter_1210.mp4
-커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_winter_1210_cover.jpg
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1be03627dd6be94385cc0570dd3253e84937fa72/reels/edu_wonjang_01.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1be03627dd6be94385cc0570dd3253e84937fa72/reels/edu_wonjang_01_cover.jpg
 ---
 원장님, 겨울방학 특강 아직 고민 중이세요? ⚡
 
@@ -637,8 +637,8 @@ https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@9fa882cfc98c6dc57105fb
 #누비다AI미래교육연구소 #늘봄학교 #방과후 #진로체험 #동아리 #메이커교육 #AI교육 #부산교육
 
 === 12/17(목) 릴스 ===
-영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_school_1217.mp4
-커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_school_1217_cover.jpg
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1be03627dd6be94385cc0570dd3253e84937fa72/reels/edu_teacher_01.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1be03627dd6be94385cc0570dd3253e84937fa72/reels/edu_teacher_01_cover.jpg
 ---
 교실에서 바로 하는 AI·메이커 수업, 현장을 담았습니다 🎬
 
