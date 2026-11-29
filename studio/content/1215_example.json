@@ -1,0 +1,55 @@
+{
+  "id": "1215_example",
+  "type": "carousel",
+  "audience": "원장",
+  "pdf": false,
+  "tag": "원장님 운영 노트",
+  "title": "[저장] 겨울방학 특강,\n<em>이 4가지</em>만 챙기세요",
+  "sub": "한 줄 설명",
+  "photo": "assets/cafe_c.png",
+  "slides": [
+    {
+      "kind": "list",
+      "label": "STEP",
+      "title": "제목",
+      "items": [
+        [
+          "소제목",
+          "설명"
+        ],
+        [
+          "소제목",
+          "설명"
+        ]
+      ]
+    },
+    {
+      "kind": "check",
+      "label": "CHECK",
+      "title": "체크리스트",
+      "items": [
+        "항목",
+        "항목"
+      ]
+    },
+    {
+      "kind": "box",
+      "label": "TIP",
+      "title": "제목",
+      "text": "상자 안 글"
+    },
+    {
+      "kind": "photo",
+      "label": "WORK",
+      "title": "작품",
+      "photo": "assets/panda_c.png",
+      "text": "사진에 보이는 사실만"
+    },
+    {
+      "kind": "cta",
+      "label": "NUBIDA",
+      "title": "수업안·교구·운영까지\n한 번에"
+    }
+  ],
+  "caption": "첫 줄 훅 📌\n\n✔ 항목\n✔ 항목\n✔ 항목\n\n저장해 두세요. 댓글에 '키워드' 남기시면 받는 방법을 답글로 알려드려요 👇\n\n📞 상담 010-2772-7870 · 카카오톡 '누비다플랫폼'"
+}

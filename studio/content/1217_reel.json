@@ -1,0 +1,21 @@
+{
+  "id": "1217_reel",
+  "type": "reel",
+  "audience": "학부모",
+  "tag": "아이들의 작품",
+  "hook": "유튜브만 보던 아이가\n<em>직접 만든</em> 무인카페",
+  "scenes": [
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "나무 조각을 하나씩 조립하고",
+      "sec": 3
+    },
+    {
+      "photo": "assets/panda_c.png",
+      "text": "코딩으로 움직이게 만들어요",
+      "sec": 3
+    }
+  ],
+  "end_text": "직접 만들고<br><em>코딩으로 움직이는</em> 수업",
+  "caption": "첫 줄 훅\n\n본문\n\n📞 010-2772-7870 · 카카오톡 '누비다플랫폼'"
+}
