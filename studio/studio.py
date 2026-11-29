@@ -58,6 +58,7 @@ def check(spec):
     if re.search(r"협찬|체험단|제공받", allt) and not re.match(r"\s*\[?(광고|협찬)", spec.get("caption", "")):
         errs.append("협찬·체험단 내용은 캡션 첫머리에 [광고] 또는 [협찬]을 표기합니다")
     hook = spec.get("hook") or spec.get("title", "")
+    if isinstance(hook, list): hook = " ".join(hook)
     plain = re.sub(r"<[^>]+>|\[저장\]", "", hook).strip()
     if len(plain) > 30: warns.append(f"첫 문장(훅)이 깁니다({len(plain)}자). 25자 안쪽을 권장합니다")
     cap = spec.get("caption", "")
@@ -508,7 +509,10 @@ def main():
     if cmd == "check": print("검사 통과"); return
     od = OUT / spec["id"]; od.mkdir(parents=True, exist_ok=True)
     print(f"[{spec['id']}] {spec['type']} 제작")
-    {"carousel": build_carousel, "reel": build_reel, "talk": build_talk}[spec["type"]](spec, od)
+    if spec["type"] == "edu":
+        import edu; edu.build_edu(spec, od)
+    else:
+        {"carousel": build_carousel, "reel": build_reel, "talk": build_talk}[spec["type"]](spec, od)
     (od / "caption.txt").write_text(caption(spec)); print(f"  캡션 caption.txt\n완료 → {od}")
 
 if __name__ == "__main__": main()
