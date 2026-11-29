@@ -3,19 +3,14 @@
   "type": "reel",
   "audience": "학부모",
   "tag": "아이들의 작품",
-  "hook": "유튜브만 보던 아이가\n<em>직접 만든</em> 무인카페",
+  "hook": "유튜브만 보던 아이가\n<em>직접 만든</em> 작품들",
+  "bgm": "bright",
   "scenes": [
-    {
-      "photo": "assets/cafe_c.png",
-      "text": "나무 조각을 하나씩 조립하고",
-      "sec": 3
-    },
-    {
-      "photo": "assets/panda_c.png",
-      "text": "코딩으로 움직이게 만들어요",
-      "sec": 3
-    }
+    {"photo": "assets/cafe_c.png", "title": "AI 무인카페", "say": "나무 조각을 하나씩 조립해서 무인카페를 만들었어요.", "sec": 3.5},
+    {"photo": "assets/panda_c.png", "title": "판다 스마트팜", "say": "판다 모양 스마트팜에는 진짜 식물을 키워요.", "sec": 3.5},
+    {"photo": "assets/iothouse_c.png", "title": "IoT 스마트하우스", "say": "코딩으로 불이 켜지는 스마트하우스도 완성했어요.", "sec": 3.5}
   ],
+  "end_say": "카카오톡에서 누비다플랫폼을 찾아 주세요.",
   "end_text": "직접 만들고<br><em>코딩으로 움직이는</em> 수업",
-  "caption": "첫 줄 훅\n\n본문\n\n📞 010-2772-7870 · 카카오톡 '누비다플랫폼'"
+  "caption": "유튜브만 보던 아이가 직접 만든 작품들 🧩\n\n✔ AI 무인카페\n✔ 판다 스마트팜\n✔ IoT 스마트하우스\n\n가까운 수업이 궁금하시면 카카오톡 '누비다플랫폼'으로 물어봐 주세요 👇"
 }
