@@ -118,13 +118,13 @@ CSS = """
 @page{size:1080px 1350px;margin:0}*{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Noto Sans CJK KR',sans-serif;color:#0B1023;letter-spacing:-0.02em;background:#fff}
 .pg{width:1080px;height:1350px;padding:90px 88px;position:relative;page-break-after:always;overflow:hidden;background:#fff}
-.dark{background:#0B1023;color:#fff}
-.brand{font-weight:900;font-size:30px;letter-spacing:.02em}.brand i{color:#8B5CF6;font-style:normal}
-.tag{display:inline-block;background:linear-gradient(90deg,#4F46E5,#8B5CF6);color:#fff;font-weight:700;font-size:28px;padding:10px 24px;border-radius:40px}
-h1{font-size:84px;font-weight:900;line-height:1.18;letter-spacing:-.04em;margin:34px 0 28px}h1 em{font-style:normal;color:#C4B5FD}h1,h2,p,div{word-break:keep-all}
-h2{font-size:58px;font-weight:900;line-height:1.25;margin:18px 0 40px;letter-spacing:-.035em}h2 em{font-style:normal;color:#6D5BF0}
-.sub{font-size:34px;line-height:1.55;color:#C7CBE0}
-.photo{position:absolute;left:88px;right:88px;bottom:150px;height:470px;border-radius:28px;background-size:cover;background-position:center}
+.dark{background:radial-gradient(700px 420px at 90% 0%,rgba(124,58,237,.12),transparent 60%),radial-gradient(600px 420px at 0% 100%,rgba(79,70,229,.10),transparent 60%),#F6F7FB;color:#141A33}
+.brand{font-weight:900;font-size:30px;letter-spacing:.02em}.brand i{color:#7C3AED;font-style:normal}
+.tag{display:inline-block;background:#EEF0FF;color:#4F46E5;font-weight:700;font-size:28px;padding:10px 24px;border-radius:40px}
+h1{font-size:84px;font-weight:900;line-height:1.18;letter-spacing:-.04em;margin:34px 0 28px}h1 em{font-style:normal;background:linear-gradient(90deg,#4F46E5,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}h1,h2,p,div{word-break:keep-all}
+h2{font-size:58px;font-weight:900;line-height:1.25;margin:18px 0 40px;letter-spacing:-.035em}h2 em{font-style:normal;background:linear-gradient(90deg,#4F46E5,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:34px;line-height:1.55;color:#5B6280}
+.photo{position:absolute;left:88px;right:88px;bottom:150px;height:470px;border-radius:28px;box-shadow:0 24px 48px rgba(20,26,51,.16);background-size:cover;background-position:center}
 .foot{position:absolute;left:88px;right:88px;bottom:60px;font-size:24px;color:#8A90AD;display:flex;justify-content:space-between}
 .num{font-size:28px;font-weight:800;color:#6D5BF0;letter-spacing:.08em}
 .item{display:flex;gap:26px;margin-bottom:44px;align-items:flex-start}
@@ -132,13 +132,13 @@ h2{font-size:58px;font-weight:900;line-height:1.25;margin:18px 0 40px;letter-spa
 .item div{font-size:35px;line-height:1.45}.item div strong{display:block;font-size:38px;margin-bottom:6px}
 .chk{font-size:36px;line-height:1.5;margin-bottom:34px;padding-left:58px;position:relative}
 .chk:before{content:'';position:absolute;left:0;top:8px;width:36px;height:36px;border:4px solid #6D5BF0;border-radius:9px}
-.box{background:#F3F2FF;border-radius:26px;padding:44px 48px;font-size:36px;line-height:1.65}
+.box{background:#F6F7FB;border:1px solid #E6E8F0;border-radius:26px;padding:44px 48px;font-size:36px;line-height:1.65}
 .cta{background:#FEE500;color:#191600;border-radius:26px;padding:38px 44px;font-size:36px;font-weight:800;line-height:1.55;margin-top:44px}
 .big{font-size:38px;line-height:1.65}
 .note{font-size:27px;color:#6B7090;margin-top:26px;line-height:1.5}
 .ph{width:100%;height:640px;border-radius:28px;background-size:cover;background-position:center;margin-bottom:40px}
 .opt{display:flex;align-items:center;gap:30px;background:#F3F2FF;border-radius:26px;padding:34px 40px;margin-bottom:26px;font-size:38px;font-weight:700}
-.opt b{flex:0 0 76px;height:76px;border-radius:50%;background:#0B1023;color:#fff;display:flex;align-items:center;justify-content:center;font-size:38px}
+.opt b{flex:0 0 76px;height:76px;border-radius:50%;background:linear-gradient(135deg,#4F46E5,#7C3AED);color:#fff;display:flex;align-items:center;justify-content:center;font-size:38px}
 .opt span{font-weight:400;font-size:31px;color:#4B5070;display:block;margin-top:4px}
 """
 def e(s): return H.escape(str(s)).replace("&lt;em&gt;", "<em>").replace("&lt;/em&gt;", "</em>").replace("&lt;br&gt;", "<br>").replace("\n", "<br>")
@@ -216,8 +216,8 @@ VCSS = """*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:19
 .cap{position:absolute;left:70px;right:70px;bottom:330px;text-align:center}
 .cap{word-break:keep-all}.cap span{display:inline;background:rgba(11,16,35,.82);color:#fff;font-size:60px;font-weight:800;line-height:1.55;padding:8px 22px;border-radius:14px;-webkit-box-decoration-break:clone}
 .mark{position:absolute;right:56px;top:72px;font-size:32px;font-weight:900;color:#fff;opacity:.9}.mark i{color:#A78BFA;font-style:normal}
-.end{position:absolute;inset:0;background:#0B1023;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 90px}
-.end h3{font-size:84px;font-weight:900;line-height:1.25;margin-bottom:60px}.end h3 em{font-style:normal;color:#C4B5FD}
+.end{position:absolute;inset:0;background:radial-gradient(700px 420px at 90% 0%,rgba(124,58,237,.12),transparent 60%),radial-gradient(600px 420px at 0% 100%,rgba(79,70,229,.10),transparent 60%),#F6F7FB;color:#141A33;display:flex;flex-direction:column;justify-content:center;padding:0 90px}
+.end h3{font-size:84px;font-weight:900;line-height:1.25;margin-bottom:60px}.end h3 em{font-style:normal;background:linear-gradient(90deg,#4F46E5,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
 .end .k{background:#FEE500;color:#191600;border-radius:30px;padding:46px 50px;font-size:50px;font-weight:800;line-height:1.55}
 """
 def shot(html_body, png, w=1080, h=1920, transparent=True):

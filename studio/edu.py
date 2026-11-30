@@ -10,29 +10,29 @@ import studio as S
 W, H = 1080, 1920
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:'Noto Sans CJK KR',sans-serif;letter-spacing:-.03em;overflow:hidden;background:transparent;word-break:keep-all}
-.bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 8%,rgba(124,58,237,.35),transparent 60%),radial-gradient(900px 900px at 0% 100%,rgba(79,70,229,.30),transparent 60%),#0B1023}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:60px 60px}
-.top{position:absolute;left:64px;right:64px;top:84px;display:flex;justify-content:space-between;align-items:center;color:#fff}
-.logo{font-weight:900;font-size:34px;letter-spacing:.02em}.logo i{color:#A78BFA;font-style:normal}
-.org{font-size:24px;color:#A5B4FC;font-weight:600}
+.bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 8%,rgba(124,58,237,.14),transparent 60%),radial-gradient(900px 900px at 0% 100%,rgba(79,70,229,.12),transparent 60%),#F6F7FB}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(20,26,51,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(20,26,51,.035) 1px,transparent 1px);background-size:60px 60px}
+.top{position:absolute;left:64px;right:64px;top:84px;display:flex;justify-content:space-between;align-items:center;color:#141A33}
+.logo{font-weight:900;font-size:34px;letter-spacing:.02em}.logo i{color:#7C3AED;font-style:normal}
+.org{font-size:24px;color:#4F46E5;font-weight:600}
 .prog{position:absolute;left:64px;right:64px;top:150px;display:flex;gap:10px}
-.prog b{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.18)}.prog b.on{background:linear-gradient(90deg,#818CF8,#C084FC)}
-.chip{position:absolute;left:64px;top:230px;display:inline-flex;align-items:center;gap:16px;background:rgba(255,255,255,.08);border:2px solid rgba(165,180,252,.45);color:#E0E7FF;border-radius:40px;padding:12px 28px 12px 14px;font-size:32px;font-weight:700}
+.prog b{flex:1;height:8px;border-radius:4px;background:rgba(20,26,51,.10)}.prog b.on{background:linear-gradient(90deg,#818CF8,#C084FC)}
+.chip{position:absolute;left:64px;top:230px;display:inline-flex;align-items:center;gap:16px;background:#fff;border:2px solid #E6E8F0;color:#141A33;border-radius:40px;padding:12px 28px 12px 14px;font-size:32px;font-weight:700}
 .chip span{background:linear-gradient(135deg,#6366F1,#A855F7);color:#fff;border-radius:30px;padding:6px 18px;font-size:26px;font-weight:800;letter-spacing:.04em}
-.title{position:absolute;left:64px;right:64px;top:320px;color:#fff;font-size:72px;font-weight:900;line-height:1.22}
-.title em{font-style:normal;color:#C4B5FD}
-.card{position:absolute;left:64px;right:64px;top:600px;height:900px;border-radius:36px;background-size:cover;background-position:center;box-shadow:0 30px 80px rgba(0,0,0,.45);border:3px solid rgba(255,255,255,.14)}
+.title{position:absolute;left:64px;right:64px;top:320px;color:#141A33;font-size:72px;font-weight:900;line-height:1.22}
+.title em{font-style:normal;background:linear-gradient(90deg,#4F46E5,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{position:absolute;left:64px;right:64px;top:600px;height:900px;border-radius:36px;background-size:cover;background-position:center;box-shadow:0 30px 70px rgba(20,26,51,.20);border:8px solid #fff}
 .sub{position:absolute;left:64px;right:64px;bottom:200px;text-align:center}
-.sub span{display:inline;background:#fff;color:#0B1023;font-size:50px;font-weight:800;line-height:1.6;padding:8px 22px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.hook{position:absolute;left:72px;right:72px;color:#fff;font-size:100px;font-weight:900;line-height:1.2}
-.hook em{font-style:normal;background:linear-gradient(90deg,#FDE68A,#FCA5A5);-webkit-background-clip:text;color:transparent}
-.kicker{position:absolute;left:72px;top:560px;font-size:36px;font-weight:700;color:#A5B4FC;letter-spacing:.06em}
-.out{position:absolute;left:64px;right:64px;display:flex;gap:30px;align-items:center;background:rgba(255,255,255,.07);border:2px solid rgba(165,180,252,.3);border-radius:30px;padding:40px 44px;color:#fff}
+.sub span{display:inline;background:#141A33;color:#fff;font-size:50px;font-weight:800;line-height:1.6;padding:8px 22px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hook{position:absolute;left:72px;right:72px;color:#141A33;font-size:100px;font-weight:900;line-height:1.2}
+.hook em{font-style:normal;background:linear-gradient(90deg,#4F46E5,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{position:absolute;left:72px;top:560px;font-size:36px;font-weight:700;color:#4F46E5;letter-spacing:.06em}
+.out{position:absolute;left:64px;right:64px;display:flex;gap:30px;align-items:center;background:#fff;border:2px solid #E6E8F0;border-radius:30px;padding:40px 44px;color:#141A33;box-shadow:0 12px 30px rgba(20,26,51,.06)}
 .out b{flex:0 0 84px;height:84px;border-radius:24px;background:linear-gradient(135deg,#6366F1,#A855F7);display:flex;align-items:center;justify-content:center;font-size:46px}
-.out div{font-size:44px;font-weight:800;line-height:1.3}.out div span{display:block;font-size:31px;font-weight:500;color:#C7D2FE;margin-top:8px}
-.end{position:absolute;left:72px;right:72px;top:520px;color:#fff}
-.end h3{font-size:88px;font-weight:900;line-height:1.22;margin-bottom:34px}.end h3 em{font-style:normal;color:#C4B5FD}
-.end p{font-size:38px;color:#C7D2FE;line-height:1.6;margin-bottom:60px}
+.out div{font-size:44px;font-weight:800;line-height:1.3}.out div span{display:block;font-size:31px;font-weight:500;color:#5B6280;margin-top:8px}
+.end{position:absolute;left:72px;right:72px;top:520px;color:#141A33}
+.end h3{font-size:88px;font-weight:900;line-height:1.22;margin-bottom:34px}.end h3 em{font-style:normal;background:linear-gradient(90deg,#4F46E5,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
+.end p{font-size:38px;color:#5B6280;line-height:1.6;margin-bottom:60px}
 .k{background:#FEE500;color:#191600;border-radius:32px;padding:48px 52px;font-size:52px;font-weight:900;line-height:1.5}
 .k small{display:block;font-size:34px;font-weight:700;margin-top:6px;color:#3d3600}
 """
