@@ -1,0 +1,630 @@
+{
+ "version": "2026-11-30a",
+ "_설명": "각 사이트 글쓰기 화면을 어떻게 누를지 적은 파일입니다. 사이트 화면이 바뀌면 이 파일만 고치면 됩니다. any 안의 후보를 위에서부터 차례로 찾습니다. publish:true 단계는 시험 모드에서 누르지 않습니다.",
+ "blog": {
+  "steps": [
+   {
+    "do": "goto",
+    "url": "https://blog.naver.com/{naver_blog_id}?Redirect=Write&",
+    "settle": 5000,
+    "note": "블로그 글쓰기 열기"
+   },
+   {
+    "do": "frame",
+    "any": [
+     "css=iframe#mainFrame",
+     "css=iframe[name=mainFrame]"
+    ],
+    "optional": true,
+    "note": "편집기 영역"
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=.se-popup-button-cancel",
+     "css=button.se-popup-button-cancel"
+    ],
+    "optional": true,
+    "timeout": 4000,
+    "note": "작성 중인 글 불러오기 → 취소"
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=.se-help-panel-close-button",
+     "css=button[class*=help] [class*=close]"
+    ],
+    "optional": true,
+    "timeout": 3000,
+    "note": "도움말 닫기"
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=.se-documentTitle .se-text-paragraph",
+     "css=.se-title-text",
+     "placeholder=제목"
+    ],
+    "note": "제목 칸"
+   },
+   {
+    "do": "type",
+    "value": "{title}",
+    "note": "제목 입력"
+   },
+   {
+    "do": "rich_body",
+    "any": [
+     "css=.se-component.se-text .se-text-paragraph",
+     "css=.se-section-text .se-text-paragraph",
+     "css=.se-content .se-text-paragraph@last"
+    ],
+    "image_button": [
+     "css=button.se-image-toolbar-button",
+     "css=button[data-name=image]",
+     "role=button[name=사진]"
+    ],
+    "image_wait": 6000,
+    "note": "본문·사진 입력",
+    "video_button": [
+     "css=button.se-video-toolbar-button",
+     "css=button[data-name=video]",
+     "role=button[name=동영상]"
+    ],
+    "video_title": [
+     "css=.nvu_title input",
+     "placeholder=제목을 입력해주세요",
+     "placeholder=제목",
+     "css=input[class*=title]"
+    ],
+    "video_done": [
+     "css=.nvu_btn_submit",
+     "role=button[name=완료]",
+     "role=button[name=확인]"
+    ],
+    "video_wait": 240
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=button[class*=publish_btn]",
+     "css=button[data-click-area='tpb.publish']",
+     "role=button[name=발행]@first"
+    ],
+    "publish": true,
+    "after": 2000,
+    "note": "발행 버튼"
+   },
+   {
+    "do": "tags",
+    "any": [
+     "css=input[class*=tag_input]",
+     "placeholder=#태그 입력",
+     "placeholder=태그 입력"
+    ],
+    "optional": true,
+    "publish": true,
+    "note": "태그"
+   },
+   {
+    "do": "reserve",
+    "note": "네이버 예약 시간",
+    "radio": [
+     "css=label[for=radio_time2]",
+     "css=input#radio_time2",
+     "css=label[class*=radio_label]:has-text('예약')",
+     "exact=예약"
+    ],
+    "date_input": [
+     "css=input[class*=input_date]",
+     "css=button[class*=date]",
+     "css=[class*=date_area] input"
+    ],
+    "month_label": [
+     "css=.ui-datepicker-title",
+     "css=[class*=datepicker] [class*=title]",
+     "css=[class*=calendar] [class*=month]"
+    ],
+    "next_month": [
+     "css=.ui-datepicker-next",
+     "css=[class*=datepicker] [class*=next]",
+     "role=button[name=다음 달]"
+    ],
+    "day_cells": [
+     "css=.ui-datepicker-calendar td a",
+     "css=[class*=calendar] td button",
+     "css=[class*=calendar] td a"
+    ],
+    "hour_select": [
+     "css=select[class*=hour]",
+     "css=select[title*=시]"
+    ],
+    "minute_select": [
+     "css=select[class*=minute]",
+     "css=select[title*=분]"
+    ]
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=button[class*=confirm_btn]",
+     "css=button[data-click-area='tpb*i.publish']",
+     "role=button[name=발행]@last"
+    ],
+    "publish": true,
+    "after": 5000,
+    "note": "최종 발행",
+    "final": true
+   },
+   {
+    "do": "mainframe",
+    "note": "주 화면"
+   },
+   {
+    "do": "expect",
+    "any": [
+     "css=.se-viewer",
+     "css=#postViewArea"
+    ],
+    "url_contains": "logNo",
+    "optional": true,
+    "publish": true,
+    "timeout": 20000,
+    "note": "발행 확인"
+   }
+  ]
+ },
+ "tistory": {
+  "steps": [
+   {
+    "do": "goto",
+    "url": "https://{tistory_blog}.tistory.com/manage/newpost/?type=post&returnURL=ENTRY",
+    "settle": 6000,
+    "note": "티스토리 글쓰기 열기"
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=#post-title-inp",
+     "placeholder=제목을 입력하세요",
+     "css=textarea[placeholder*=제목]",
+     "css=input[placeholder*=제목]"
+    ],
+    "note": "제목 칸"
+   },
+   {
+    "do": "type",
+    "value": "{title}",
+    "note": "제목 입력"
+   },
+   {
+    "do": "frame",
+    "any": [
+     "css=iframe#editor-tistory_ifr",
+     "css=iframe[id$=_ifr]",
+     "css=.mce-edit-area iframe"
+    ],
+    "note": "본문 편집기"
+   },
+   {
+    "do": "rich_body",
+    "any": [
+     "css=body#tinymce",
+     "css=body[contenteditable=true]",
+     "css=body"
+    ],
+    "image_in_main": true,
+    "image_button": [
+     "css=#mceu_0-open",
+     "css=#mceu_0 button",
+     "css=button[aria-label*=첨부]",
+     "role=button[name=첨부]",
+     "text=첨부"
+    ],
+    "image_menu": [
+     "css=#attach-image",
+     "role=menuitem[name=사진]",
+     "exact=사진"
+    ],
+    "image_wait": 5000,
+    "note": "본문·사진 입력"
+   },
+   {
+    "do": "mainframe",
+    "note": "주 화면"
+   },
+   {
+    "do": "tags",
+    "any": [
+     "css=#tagText",
+     "placeholder=태그입력",
+     "css=input[placeholder*=태그]"
+    ],
+    "optional": true,
+    "note": "태그"
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=#publish-layer-btn",
+     "role=button[name=완료]",
+     "exact=완료"
+    ],
+    "publish": true,
+    "after": 2500,
+    "note": "완료(발행 설정 열기)"
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=label[for=open20]",
+     "css=#open20",
+     "css=input[value='20']",
+     "exact=공개"
+    ],
+    "publish": true,
+    "after": 800,
+    "note": "공개 선택"
+   },
+   {
+    "do": "click",
+    "any": [
+     "css=#publish-btn",
+     "role=button[name=공개 발행]",
+     "text=공개 발행"
+    ],
+    "publish": true,
+    "final": true,
+    "after": 5000,
+    "note": "공개 발행"
+   },
+   {
+    "do": "expect",
+    "any": [
+     "text=글 관리",
+     "css=.post-item",
+     "css=.list_post"
+    ],
+    "url_contains": "manage/posts",
+    "optional": true,
+    "publish": true,
+    "timeout": 20000,
+    "note": "발행 확인"
+   }
+  ]
+ },
+ "place": {
+  "steps": [
+   {
+    "do": "goto",
+    "url": "{smartplace_news_url}",
+    "settle": 5000,
+    "note": "스마트플레이스 소식 화면"
+   },
+   {
+    "do": "click",
+    "any": [
+     "text=새소식 작성",
+     "text=소식 작성",
+     "text=새소식 쓰기",
+     "text=소식 쓰기",
+     "role=button[name=작성하기]",
+     "role=link[name=작성하기]"
+    ],
+    "optional": true,
+    "after": 2500,
+    "note": "소식 작성 열기"
+   },
+   {
+    "do": "upload",
+    "any": [
+     "css=input[type=file][accept*=image]",
+     "css=input[type=file]"
+    ],
+    "max": 5,
+    "optional": true,
+    "note": "사진 올리기"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "placeholder=제목",
+     "css=input[name=title]",
+     "css=input[placeholder*=제목]"
+    ],
+    "value": "{title}",
+    "optional": true,
+    "note": "제목"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "css=textarea",
+     "css=[contenteditable=true]"
+    ],
+    "value": "{body}",
+    "type": true,
+    "note": "본문"
+   },
+   {
+    "do": "click",
+    "any": [
+     "role=button[name=등록]",
+     "role=button[name=작성완료]",
+     "role=button[name=완료]",
+     "role=button[name=게시]",
+     "exact=등록"
+    ],
+    "publish": true,
+    "after": 3000,
+    "note": "등록"
+   },
+   {
+    "do": "click",
+    "any": [
+     "role=button[name=확인]",
+     "exact=확인"
+    ],
+    "optional": true,
+    "publish": true,
+    "timeout": 4000,
+    "note": "확인 창"
+   }
+  ]
+ },
+ "kakao": {
+  "steps": [
+   {
+    "do": "goto",
+    "url": "https://center-pf.kakao.com/{kakao_channel_id}/posts/new",
+    "settle": 5000,
+    "note": "카카오 채널 새 소식"
+   },
+   {
+    "do": "upload",
+    "any": [
+     "css=input[type=file][accept*=image]",
+     "css=input[type=file]"
+    ],
+    "max": 5,
+    "optional": true,
+    "note": "사진 올리기"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "placeholder=제목",
+     "css=input[placeholder*=제목]",
+     "css=input[name=title]"
+    ],
+    "value": "{title}",
+    "optional": true,
+    "note": "제목"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "css=textarea",
+     "css=[contenteditable=true]"
+    ],
+    "value": "{body}",
+    "type": true,
+    "note": "본문"
+   },
+   {
+    "do": "click",
+    "any": [
+     "role=button[name=공유하기]",
+     "role=button[name=발행]",
+     "role=button[name=완료]",
+     "role=button[name=등록]",
+     "exact=공유하기"
+    ],
+    "publish": true,
+    "after": 3000,
+    "note": "공유(발행)"
+   },
+   {
+    "do": "click",
+    "any": [
+     "role=button[name=확인]",
+     "exact=확인"
+    ],
+    "optional": true,
+    "publish": true,
+    "timeout": 4000,
+    "note": "확인 창"
+   }
+  ]
+ },
+ "daangn": {
+  "steps": [
+   {
+    "do": "goto",
+    "url": "{daangn_news_url}",
+    "settle": 5000,
+    "note": "당근 소식 쓰기"
+   },
+   {
+    "do": "click",
+    "any": [
+     "text=소식 쓰기",
+     "text=소식 작성",
+     "role=button[name=글쓰기]"
+    ],
+    "optional": true,
+    "after": 2500,
+    "note": "소식 쓰기 열기"
+   },
+   {
+    "do": "upload",
+    "any": [
+     "css=input[type=file][accept*=image]",
+     "css=input[type=file]"
+    ],
+    "max": 5,
+    "optional": true,
+    "note": "사진 올리기"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "placeholder=제목",
+     "css=input[placeholder*=제목]",
+     "css=input[name=title]"
+    ],
+    "value": "{title}",
+    "optional": true,
+    "note": "제목"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "css=textarea",
+     "css=[contenteditable=true]"
+    ],
+    "value": "{body}",
+    "type": true,
+    "note": "본문"
+   },
+   {
+    "do": "click",
+    "any": [
+     "role=button[name=완료]",
+     "role=button[name=게시하기]",
+     "role=button[name=등록]",
+     "role=button[name=올리기]",
+     "exact=완료"
+    ],
+    "publish": true,
+    "after": 3000,
+    "note": "게시"
+   },
+   {
+    "do": "click",
+    "any": [
+     "role=button[name=확인]",
+     "exact=확인"
+    ],
+    "optional": true,
+    "publish": true,
+    "timeout": 4000,
+    "note": "확인 창"
+   }
+  ]
+ },
+ "naver_design": {
+  "steps": [
+   {
+    "do": "goto",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}/config/blog",
+    "settle": 5000,
+    "note": "블로그 정보 화면 열기"
+   },
+   {
+    "do": "frame",
+    "any": [
+     "css=iframe#papermain",
+     "css=iframe[name=papermain]"
+    ],
+    "optional": true,
+    "note": "설정 영역"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "label=블로그명",
+     "css=input#blogName",
+     "css=input[name=blogName]",
+     "css=input[name*=blogName i]",
+     "css=input[name*=title i]"
+    ],
+    "value": "{blog_name}",
+    "optional": true,
+    "note": "블로그명 입력"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "label=별명",
+     "css=input#nickName",
+     "css=input[name=nickName]",
+     "css=input[name*=nick i]"
+    ],
+    "value": "{nickname}",
+    "optional": true,
+    "note": "별명 입력"
+   },
+   {
+    "do": "fill",
+    "any": [
+     "label=소개글",
+     "css=textarea#blogDirectoryDesc",
+     "css=textarea[name*=intro i]",
+     "css=textarea[name*=desc i]",
+     "css=textarea@first"
+    ],
+    "value": "{intro}",
+    "optional": true,
+    "note": "소개글 입력"
+   },
+   {
+    "do": "upload",
+    "any": [
+     "css=input[type=file][accept*=image]",
+     "css=input[type=file]"
+    ],
+    "optional": true,
+    "after": 4000,
+    "note": "블로그 프로필 이미지"
+   },
+   {
+    "do": "guide",
+    "title": "네이버 블로그 꾸미기 1/4 — 블로그 정보",
+    "text": "블로그명·별명·소개글·프로필 이미지가 들어갔는지 확인해 주세요.\n비어 있는 칸은 아래 값으로 직접 채워 주세요.\n\n블로그명: {blog_name}\n별명: {nickname}\n프로필 이미지: 열린 폴더의 profile.jpg",
+    "open_kit": true,
+    "note": "블로그 정보 확인(대표님)"
+   },
+   {
+    "do": "click",
+    "any": [
+     "role=button[name=확인]",
+     "css=input[type=submit][value=확인]",
+     "css=button:has-text('확인')",
+     "text=확인"
+    ],
+    "publish": true,
+    "optional": true,
+    "after": 3000,
+    "note": "블로그 정보 저장"
+   },
+   {
+    "do": "mainframe",
+    "note": "화면 전환"
+   },
+   {
+    "do": "guide",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}/config/category",
+    "title": "네이버 블로그 꾸미기 2/4 — 카테고리",
+    "text": "카테고리 관리 화면입니다. 아래 5개를 만들고 [확인]을 눌러 저장해 주세요.\n\n{categories}",
+    "note": "카테고리 안내"
+   },
+   {
+    "do": "guide",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}",
+    "title": "네이버 블로그 꾸미기 3/4 — 스킨·타이틀",
+    "text": "꾸미기 설정 → 스킨 선택에서 흰 배경의 단색 스킨을 고르고,\n꾸미기 설정 → 세부 디자인 설정(리모콘) → 타이틀에서\n이미지 사용 → 열린 폴더의 title_966x300.jpg 를 올린 뒤 '블로그 제목 표시'는 끄고 [적용]해 주세요.\n포인트 색은 #4F46E5 입니다.",
+    "open_kit": true,
+    "note": "스킨·타이틀 안내"
+   },
+   {
+    "do": "guide",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}",
+    "title": "네이버 블로그 꾸미기 4/4 — 레이아웃·상담 배너",
+    "text": "꾸미기 설정 → 레이아웃·위젯 설정에서\n· 레이아웃: 본문 + 오른쪽 사이드바\n· 위젯: 프로필, 카테고리, 검색, 인기글만 켜기\n· 위젯 직접등록: 폴더의 '상담배너_위젯코드.txt' 안내대로 등록\n마지막에 [적용]을 눌러 주세요.",
+    "open_kit": true,
+    "note": "레이아웃·위젯 안내"
+   }
+  ]
+ }
+}
