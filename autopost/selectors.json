@@ -647,7 +647,8 @@
     "value": "① 원장님 운영 노트",
     "events": true,
     "optional": true,
-    "note": "→ ① 원장님 운영 노트"
+    "note": "→ ① 원장님 운영 노트",
+    "needs_prev": true
    },
    {
     "do": "click",
@@ -668,7 +669,8 @@
     "value": "② 학교·늘봄 수업",
     "events": true,
     "optional": true,
-    "note": "→ ② 학교·늘봄 수업"
+    "note": "→ ② 학교·늘봄 수업",
+    "needs_prev": true
    },
    {
     "do": "click",
@@ -689,7 +691,8 @@
     "value": "④ 무료 자료",
     "events": true,
     "optional": true,
-    "note": "→ ④ 무료 자료"
+    "note": "→ ④ 무료 자료",
+    "needs_prev": true
    },
    {
     "do": "click",
@@ -710,7 +713,8 @@
     "value": "⑤ 누비다 소식",
     "events": true,
     "optional": true,
-    "note": "→ ⑤ 누비다 소식"
+    "note": "→ ⑤ 누비다 소식",
+    "needs_prev": true
    },
    {
     "do": "click",
@@ -731,7 +735,8 @@
     "value": "③ 아이들의 작품",
     "events": true,
     "optional": true,
-    "note": "→ ③ 아이들의 작품"
+    "note": "→ ③ 아이들의 작품",
+    "needs_prev": true
    },
    {
     "do": "click",
