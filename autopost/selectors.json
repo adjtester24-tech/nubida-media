@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30a",
+ "version": "2026-11-30b",
  "_설명": "각 사이트 글쓰기 화면을 어떻게 누를지 적은 파일입니다. 사이트 화면이 바뀌면 이 파일만 고치면 됩니다. any 안의 후보를 위에서부터 차례로 찾습니다. publish:true 단계는 시험 모드에서 누르지 않습니다.",
  "blog": {
   "steps": [
@@ -533,6 +533,7 @@
    {
     "do": "fill",
     "any": [
+     "xpath=//*[normalize-space(text())='블로그명']/following::input[not(@type) or @type='text'][1]",
      "label=블로그명",
      "css=input#blogName",
      "css=input[name=blogName]",
@@ -546,6 +547,7 @@
    {
     "do": "fill",
     "any": [
+     "xpath=//*[normalize-space(text())='별명']/following::input[not(@type) or @type='text'][1]",
      "label=별명",
      "css=input#nickName",
      "css=input[name=nickName]",
@@ -558,6 +560,7 @@
    {
     "do": "fill",
     "any": [
+     "xpath=//*[normalize-space(text())='소개글']/following::textarea[1]",
      "label=소개글",
      "css=textarea#blogDirectoryDesc",
      "css=textarea[name*=intro i]",
@@ -581,17 +584,19 @@
    {
     "do": "guide",
     "title": "네이버 블로그 꾸미기 1/4 — 블로그 정보",
-    "text": "블로그명·별명·소개글·프로필 이미지가 들어갔는지 확인해 주세요.\n비어 있는 칸은 아래 값으로 직접 채워 주세요.\n\n블로그명: {blog_name}\n별명: {nickname}\n프로필 이미지: 열린 폴더의 profile.jpg",
+    "text": "자동 입력 결과를 확인해 주세요. 비어 있거나 예전 값이면 아래 값으로 직접 바꿔 주세요.\n\n블로그명: {blog_name}\n별명: {nickname}\n소개글: {intro}\n프로필 이미지: 열린 폴더의 profile.jpg\n\n※ 이 창의 [확인]은 '다음 단계로'입니다.\n  [🎨 네이버 블로그 꾸미기]로 실행했다면 다음에 화면 아래 초록 [확인]이 자동으로 눌려 저장됩니다.\n  [🧪 꾸미기 시험]은 저장하지 않습니다.",
     "open_kit": true,
     "note": "블로그 정보 확인(대표님)"
    },
    {
     "do": "click",
     "any": [
+     "css=#saveBtn",
+     "css=a:has-text('확인') >> nth=-1",
      "role=button[name=확인]",
      "css=input[type=submit][value=확인]",
-     "css=button:has-text('확인')",
-     "text=확인"
+     "css=button:has-text('확인')@last",
+     "text=확인@last"
     ],
     "publish": true,
     "optional": true,
@@ -606,7 +611,7 @@
     "do": "guide",
     "url": "https://admin.blog.naver.com/{naver_blog_id}/config/category",
     "title": "네이버 블로그 꾸미기 2/4 — 카테고리",
-    "text": "카테고리 관리 화면입니다. 아래 5개를 만들고 [확인]을 눌러 저장해 주세요.\n\n{categories}",
+    "text": "카테고리 관리 화면입니다. 글 41개가 있으니 '삭제'하지 말고 이름만 바꿔 주세요.\n(카테고리 클릭 → 오른쪽 '카테고리명' 수정)\n\n누비다플랫폼 소개 → ⑤ 누비다 소식\n교육활동 → ② 학교·늘봄 수업\n교육프로그램 → ① 원장님 운영 노트\n교육자료 → ④ 무료 자료\n[+카테고리 추가] → ③ 아이들의 작품\n\n순서는 '위/아래' 버튼으로 ①~⑤ 맞춘 뒤 맨 아래 초록 [확인]을 눌러 저장하세요.\n이 창의 [확인]은 '다음 단계로'입니다.",
     "note": "카테고리 안내"
    },
    {
