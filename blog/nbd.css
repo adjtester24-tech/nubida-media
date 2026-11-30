@@ -68,3 +68,8 @@ body,button,input,select,textarea,#header,#container,#footer{font-family:'Preten
  .nbd-section{padding:52px 0}.nbd-h2{font-size:24px;margin-bottom:24px}
  .nbd-btn{flex:1 1 auto}
 }
+/* fix: cover sidebar divider line on home sections */
+#tt-body-index .nbd-home{position:relative;z-index:30;background:#fff}
+.nbd-section{background:#fff}
+.nbd-soft{background:var(--nbd-soft)}
+.nbd-posts-title{display:none}
