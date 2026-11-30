@@ -761,8 +761,8 @@ Merry Christmas 🎄
 #누비다AI미래교육연구소 #초등코딩 #메이커교육 #AI교육 #부산맘
 
 === 12/26(토) 릴스 ===
-영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_faq_1226.mp4
-커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@d84c1c6f17ae5dd6efbe625ede04b142bd820ba7/reels/nubida_reel_faq_1226_cover.jpg
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1a94c8949f0822d1e47a5646beb20645d9a662db/reels/nubida_reel_faq_1226_p.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@1a94c8949f0822d1e47a5646beb20645d9a662db/reels/nubida_reel_faq_1226_p_cover.jpg
 ---
 원장님들이 제일 많이 묻는 질문 3가지 💬
 
