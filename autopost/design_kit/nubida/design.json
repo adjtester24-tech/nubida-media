@@ -4,5 +4,6 @@
  "intro": "아이는 직접 만들고, 원장님은 관리가 쉬워집니다. AI·메이커 코딩 교육 | 공부방·교습소 도입 · 학교 늘봄·방과후 수업 | 문의 010-2772-7870",
  "profile": "profile.jpg",
  "categories": "① 원장님 운영 노트\n② 학교·늘봄 수업\n③ 아이들의 작품\n④ 무료 자료\n⑤ 누비다 소식",
- "cover": "cover_mobile.jpg"
+ "cover": "cover_mobile.jpg",
+ "widget_code": "<div style=\"width:170px\"><a href=\"https://xn--od1bqqv8i85hml3aulb.kr/pages/contact.html\" target=\"_blank\"><img src=\"https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/widget_consult.jpg\" width=\"170\" alt=\"수업·도입 상담\"></a><a href=\"https://xn--od1bqqv8i85hml3aulb.kr/pages/partnership.html\" target=\"_blank\"><img src=\"https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/card_wonjang.jpg\" width=\"170\" style=\"margin-top:8px\" alt=\"원장님 수업 도입\"></a><a href=\"https://xn--od1bqqv8i85hml3aulb.kr/pages/contact.html\" target=\"_blank\"><img src=\"https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/card_school.jpg\" width=\"170\" style=\"margin-top:6px\" alt=\"학교 늘봄·방과후\"></a><a href=\"https://xn--od1bqqv8i85hml3aulb.kr/pages/find-academy.html\" target=\"_blank\"><img src=\"https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/card_parent.jpg\" width=\"170\" style=\"margin-top:6px\" alt=\"교육기관 찾기\"></a></div>"
 }

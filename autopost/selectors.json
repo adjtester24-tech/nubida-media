@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30c",
+ "version": "2026-11-30d",
  "_설명": "각 사이트 글쓰기 화면을 어떻게 누를지 적은 파일입니다. 사이트 화면이 바뀌면 이 파일만 고치면 됩니다. any 안의 후보를 위에서부터 차례로 찾습니다. publish:true 단계는 시험 모드에서 누르지 않습니다.",
  "blog": {
   "steps": [
@@ -592,11 +592,10 @@
     "note": "블로그 정보 저장"
    },
    {
-    "do": "guide",
-    "title": "네이버 블로그 꾸미기 1/5 — 블로그 정보",
-    "text": "블로그 정보 화면입니다. 아래처럼 바뀌었는지 확인해 주세요.\n안 바뀐 칸은 직접 고친 뒤 맨 아래 초록 [확인]을 눌러 저장해 주세요.\n\n블로그명: {blog_name}\n별명: {nickname}\n소개글: {intro}\n프로필 이미지: profile.jpg / 모바일앱 커버: cover_mobile.jpg (열린 폴더)\n\n※ 이 알림창의 [확인]은 '다음 단계로'입니다.",
-    "open_kit": true,
-    "note": "블로그 정보 확인"
+    "do": "snapall",
+    "tag": "info",
+    "optional": true,
+    "note": "진단 저장(info)"
    },
    {
     "do": "mainframe",
@@ -739,6 +738,127 @@
     "needs_prev": true
    },
    {
+    "do": "snapall",
+    "tag": "category_before_order",
+    "optional": true,
+    "note": "진단 저장(category_before_order)"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'① 원장님 운영 노트')]"
+    ],
+    "optional": true,
+    "after": 600,
+    "note": "'① 원장님 운영 노트' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='맨아래' or @value='맨아래'])[last()]",
+     "xpath=(//img[@alt='맨아래'])[last()]",
+     "text=맨아래@last"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 600,
+    "note": "맨아래로"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'② 학교·늘봄 수업')]"
+    ],
+    "optional": true,
+    "after": 600,
+    "note": "'② 학교·늘봄 수업' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='맨아래' or @value='맨아래'])[last()]",
+     "xpath=(//img[@alt='맨아래'])[last()]",
+     "text=맨아래@last"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 600,
+    "note": "맨아래로"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'③ 아이들의 작품')]"
+    ],
+    "optional": true,
+    "after": 600,
+    "note": "'③ 아이들의 작품' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='맨아래' or @value='맨아래'])[last()]",
+     "xpath=(//img[@alt='맨아래'])[last()]",
+     "text=맨아래@last"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 600,
+    "note": "맨아래로"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'④ 무료 자료')]"
+    ],
+    "optional": true,
+    "after": 600,
+    "note": "'④ 무료 자료' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='맨아래' or @value='맨아래'])[last()]",
+     "xpath=(//img[@alt='맨아래'])[last()]",
+     "text=맨아래@last"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 600,
+    "note": "맨아래로"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'⑤ 누비다 소식')]"
+    ],
+    "optional": true,
+    "after": 600,
+    "note": "'⑤ 누비다 소식' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='맨아래' or @value='맨아래'])[last()]",
+     "xpath=(//img[@alt='맨아래'])[last()]",
+     "text=맨아래@last"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 600,
+    "note": "맨아래로"
+   },
+   {
     "do": "click",
     "anyframe": true,
     "any": [
@@ -753,16 +873,186 @@
     "note": "카테고리 저장"
    },
    {
-    "do": "guide",
-    "title": "네이버 블로그 꾸미기 2/5 — 카테고리",
-    "text": "카테고리가 아래처럼 바뀌었는지 확인해 주세요. (글 41개가 있으니 '삭제'는 하지 마세요)\n\n교육프로그램 → ① 원장님 운영 노트\n교육활동 → ② 학교·늘봄 수업\n(새로 추가) ③ 아이들의 작품\n교육자료 → ④ 무료 자료\n누비다플랫폼 소개 → ⑤ 누비다 소식\n\n안 바뀐 것은 카테고리를 클릭 → 오른쪽 '카테고리명'을 고치고,\n순서는 '위/아래/맨위' 버튼으로 ①~⑤ 맞춘 뒤 맨 아래 초록 [확인]을 눌러 주세요.\n점선(구분선)은 지워도 됩니다.",
-    "note": "카테고리 확인"
+    "do": "snapall",
+    "tag": "category_after",
+    "optional": true,
+    "note": "진단 저장(category_after)"
    },
    {
-    "do": "guide",
-    "title": "네이버 블로그 꾸미기 3/5 — 상단 메뉴",
-    "text": "왼쪽 '상단메뉴 설정'을 눌러 주세요.\n\n· 메뉴사용: 프롤로그 끄기, 지도 끄기, 서재 끄기 (블로그만 사용)\n· 상단 메뉴 지정: 왼쪽 목록에서 ①, ②, ③, ④를 하나씩 선택 → [선택▶] (최대 4개)\n· 맨 아래 초록 [확인]\n\n→ 티스토리처럼 블로그 위쪽에 메뉴 4개가 나란히 보입니다.",
-    "note": "상단 메뉴 안내"
+    "do": "mainframe",
+    "note": "화면 전환"
+   },
+   {
+    "do": "goto",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}",
+    "settle": 4000,
+    "note": "관리 화면"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=메뉴·글·동영상 관리"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "메뉴·글·동영상 관리"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=상단메뉴 설정"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "상단메뉴 설정"
+   },
+   {
+    "do": "check",
+    "anyframe": true,
+    "any": [
+     "xpath=(//td|//th|//span|//label)[normalize-space(.)='프롤로그']/following::input[@type='checkbox'][1]"
+    ],
+    "checked": false,
+    "optional": true,
+    "note": "프롤로그 메뉴 끄기"
+   },
+   {
+    "do": "check",
+    "anyframe": true,
+    "any": [
+     "xpath=(//td|//th|//span|//label)[normalize-space(.)='지도']/following::input[@type='checkbox'][1]"
+    ],
+    "checked": false,
+    "optional": true,
+    "note": "지도 메뉴 끄기"
+   },
+   {
+    "do": "check",
+    "anyframe": true,
+    "any": [
+     "xpath=(//td|//th|//span|//label)[normalize-space(.)='서재']/following::input[@type='checkbox'][1]"
+    ],
+    "checked": false,
+    "optional": true,
+    "note": "서재 메뉴 끄기"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[starts-with(normalize-space(text()),'① 원장님 운영 노트')])[1]"
+    ],
+    "optional": true,
+    "after": 500,
+    "note": "상단메뉴 '① 원장님 운영 노트' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='선택' or @value='선택'])[last()]",
+     "xpath=(//img[@alt='선택'])[last()]",
+     "text=선택@last",
+     "xpath=(//*[starts-with(normalize-space(.),'선택')][not(*)])[last()]"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 700,
+    "note": "선택 ▶"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[starts-with(normalize-space(text()),'② 학교·늘봄 수업')])[1]"
+    ],
+    "optional": true,
+    "after": 500,
+    "note": "상단메뉴 '② 학교·늘봄 수업' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='선택' or @value='선택'])[last()]",
+     "xpath=(//img[@alt='선택'])[last()]",
+     "text=선택@last",
+     "xpath=(//*[starts-with(normalize-space(.),'선택')][not(*)])[last()]"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 700,
+    "note": "선택 ▶"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[starts-with(normalize-space(text()),'③ 아이들의 작품')])[1]"
+    ],
+    "optional": true,
+    "after": 500,
+    "note": "상단메뉴 '③ 아이들의 작품' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='선택' or @value='선택'])[last()]",
+     "xpath=(//img[@alt='선택'])[last()]",
+     "text=선택@last",
+     "xpath=(//*[starts-with(normalize-space(.),'선택')][not(*)])[last()]"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 700,
+    "note": "선택 ▶"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[starts-with(normalize-space(text()),'④ 무료 자료')])[1]"
+    ],
+    "optional": true,
+    "after": 500,
+    "note": "상단메뉴 '④ 무료 자료' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='선택' or @value='선택'])[last()]",
+     "xpath=(//img[@alt='선택'])[last()]",
+     "text=선택@last",
+     "xpath=(//*[starts-with(normalize-space(.),'선택')][not(*)])[last()]"
+    ],
+    "optional": true,
+    "needs_prev": true,
+    "after": 700,
+    "note": "선택 ▶"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span][normalize-space(.)='확인'])[last()]",
+     "xpath=(//input[@value='확인' or @alt='확인'])[last()]",
+     "xpath=(//img[@alt='확인'])[last()]",
+     "text=확인@last"
+    ],
+    "publish": true,
+    "optional": true,
+    "after": 4000,
+    "note": "상단메뉴 저장"
+   },
+   {
+    "do": "snapall",
+    "tag": "topmenu",
+    "optional": true,
+    "note": "진단 저장(topmenu)"
    },
    {
     "do": "mainframe",
@@ -785,18 +1075,294 @@
     "note": "꾸미기 설정"
    },
    {
-    "do": "guide",
-    "title": "네이버 블로그 꾸미기 4/5 — 스킨·타이틀",
-    "text": "① 스킨 선택: '라인'(흰 배경, 깔끔한 글 목록)을 고르고 아래 [스킨 적용]\n② 왼쪽 '타이틀 꾸미기' (또는 세부 디자인 설정 → 타이틀):\n   · 이미지 직접등록 → 열린 폴더의 title_966x300.jpg\n   · 높이 300, '블로그 제목' 표시 끄기 → [적용]\n③ 세부 디자인 설정에서 전체 박스 색은 흰색, 포인트 색 #4F46E5\n\n→ 티스토리 첫 화면과 같은 연보라 배너가 블로그 맨 위에 보입니다.",
-    "open_kit": true,
-    "note": "스킨·타이틀 안내"
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=스킨 선택"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "스킨 선택"
    },
    {
-    "do": "guide",
-    "title": "네이버 블로그 꾸미기 5/5 — 레이아웃·상담 위젯",
-    "text": "왼쪽 '레이아웃·위젯 설정':\n· 레이아웃: 본문 왼쪽 + 사이드바 오른쪽 (1단 사이드바)\n· 위젯: 프로필, 카테고리, 검색만 켜고 나머지(방문자·이웃·태그 등) 끄기\n· 오른쪽 아래 [+위젯 직접등록] → 열린 메모장의 코드를 그대로 붙여넣기\n  (상담 배너 + 원장님/학교/학부모 바로가기 카드 3개)\n· '누비다 상담' 위젯을 사이드바 맨 위로 끌어다 놓고 [적용]\n\n다 하셨으면 블로그 첫 화면을 캡처해 Claude에게 보내 주세요.",
-    "open_file": "상담배너_위젯코드.txt",
-    "note": "레이아웃·위젯 안내"
+    "do": "check",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='라인']/preceding::input[@type='radio'][1]",
+     "label=라인"
+    ],
+    "checked": true,
+    "optional": true,
+    "note": "스킨 '라인' 선택"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='스킨 적용' or @value='스킨 적용'])[last()]",
+     "xpath=(//img[@alt='스킨 적용'])[last()]",
+     "text=스킨 적용@last",
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='적용' or @value='적용'])[last()]",
+     "xpath=(//img[@alt='적용'])[last()]",
+     "text=적용@last"
+    ],
+    "publish": true,
+    "optional": true,
+    "needs_prev": true,
+    "after": 4000,
+    "note": "스킨 적용"
+   },
+   {
+    "do": "snapall",
+    "tag": "skin",
+    "optional": true,
+    "note": "진단 저장(skin)"
+   },
+   {
+    "do": "mainframe",
+    "note": "화면 전환"
+   },
+   {
+    "do": "goto",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}",
+    "settle": 4000,
+    "note": "관리 화면"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=꾸미기 설정"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "꾸미기 설정"
+   },
+   {
+    "do": "popup_open",
+    "anyframe": true,
+    "any": [
+     "text=타이틀 꾸미기",
+     "text=세부 디자인 설정"
+    ],
+    "optional": true,
+    "after": 5000,
+    "note": "타이틀 꾸미기 열기"
+   },
+   {
+    "do": "snapall",
+    "tag": "title_open",
+    "optional": true,
+    "note": "진단 저장(title_open)"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='직접등록']",
+     "text=직접등록"
+    ],
+    "optional": true,
+    "after": 1500,
+    "note": "직접등록"
+   },
+   {
+    "do": "upload_click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='파일 등록']",
+     "xpath=//*[normalize-space(text())='찾아보기']",
+     "xpath=//*[normalize-space(text())='이미지 등록']",
+     "xpath=//*[normalize-space(text())='파일 찾기']"
+    ],
+    "file": "title_966x300.jpg",
+    "optional": true,
+    "after": 4000,
+    "note": "타이틀 이미지 올리기"
+   },
+   {
+    "do": "check",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[contains(normalize-space(text()),'블로그 제목')]/preceding::input[@type='checkbox'][1]"
+    ],
+    "checked": false,
+    "optional": true,
+    "note": "블로그 제목 글자 끄기"
+   },
+   {
+    "do": "snapall",
+    "tag": "title_set",
+    "optional": true,
+    "note": "진단 저장(title_set)"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='적용' or @value='적용'])[last()]",
+     "xpath=(//img[@alt='적용'])[last()]",
+     "text=적용@last"
+    ],
+    "publish": true,
+    "optional": true,
+    "after": 4000,
+    "note": "타이틀 적용"
+   },
+   {
+    "do": "popup_close",
+    "note": "원래 창으로"
+   },
+   {
+    "do": "mainframe",
+    "note": "화면 전환"
+   },
+   {
+    "do": "goto",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}",
+    "settle": 4000,
+    "note": "관리 화면"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=꾸미기 설정"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "꾸미기 설정"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=레이아웃·위젯 설정"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "레이아웃·위젯 설정"
+   },
+   {
+    "do": "snapall",
+    "tag": "layout",
+    "optional": true,
+    "note": "진단 저장(layout)"
+   },
+   {
+    "do": "popup_open",
+    "anyframe": true,
+    "any": [
+     "text=위젯 직접등록"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "위젯 직접등록 열기"
+   },
+   {
+    "do": "fill",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[contains(normalize-space(text()),'위젯명')]/following::input[1]",
+     "css=input[type=text]@first"
+    ],
+    "value": "누비다 상담",
+    "optional": true,
+    "note": "위젯명"
+   },
+   {
+    "do": "fill",
+    "anyframe": true,
+    "any": [
+     "css=textarea@first"
+    ],
+    "value": "{widget_code}",
+    "optional": true,
+    "note": "위젯 코드"
+   },
+   {
+    "do": "snapall",
+    "tag": "widget_form",
+    "optional": true,
+    "note": "진단 저장(widget_form)"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='다음' or @value='다음'])[last()]",
+     "xpath=(//img[@alt='다음'])[last()]",
+     "text=다음@last"
+    ],
+    "optional": true,
+    "after": 2500,
+    "note": "다음"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='등록' or @value='등록'])[last()]",
+     "xpath=(//img[@alt='등록'])[last()]",
+     "text=등록@last"
+    ],
+    "publish": true,
+    "optional": true,
+    "after": 3000,
+    "note": "위젯 등록"
+   },
+   {
+    "do": "popup_close",
+    "note": "원래 창으로"
+   },
+   {
+    "do": "wait",
+    "ms": 2000
+   },
+   {
+    "do": "check",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='누비다 상담']/preceding::input[@type='checkbox'][1]"
+    ],
+    "checked": true,
+    "optional": true,
+    "note": "상담 위젯 켜기"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span or self::input][normalize-space(.)='적용' or @value='적용'])[last()]",
+     "xpath=(//img[@alt='적용'])[last()]",
+     "text=적용@last"
+    ],
+    "publish": true,
+    "optional": true,
+    "after": 4000,
+    "note": "레이아웃 적용"
+   },
+   {
+    "do": "snapall",
+    "tag": "layout_done",
+    "optional": true,
+    "note": "진단 저장(layout_done)"
+   },
+   {
+    "do": "mainframe",
+    "note": "화면 전환"
+   },
+   {
+    "do": "goto",
+    "url": "https://blog.naver.com/{naver_blog_id}",
+    "settle": 5000,
+    "note": "블로그 첫 화면"
+   },
+   {
+    "do": "snapall",
+    "tag": "blog_home",
+    "optional": true,
+    "note": "진단 저장(blog_home)"
    }
   ]
  }
