@@ -1,0 +1,7 @@
+[위젯 직접등록 방법]
+꾸미기 설정 → 레이아웃·위젯 설정 → 오른쪽 아래 [+위젯 직접등록]
+· 위젯명: 누비다 상담
+· 위젯 코드입력: 아래 줄 전체(<div 부터 </div> 까지)를 복사해 붙여넣기 → [다음] → [등록]
+· 등록 후 위젯 목록에서 '누비다 상담'을 오른쪽 사이드바 맨 위로 끌어다 놓고 [적용]
+
+<div style="width:170px"><a href="https://xn--od1bqqv8i85hml3aulb.kr/pages/contact.html" target="_blank"><img src="https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/widget_consult.jpg" width="170" alt="수업·도입 상담"></a><a href="https://xn--od1bqqv8i85hml3aulb.kr/pages/partnership.html" target="_blank"><img src="https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/card_wonjang.jpg" width="170" style="margin-top:8px" alt="원장님 수업 도입"></a><a href="https://xn--od1bqqv8i85hml3aulb.kr/pages/contact.html" target="_blank"><img src="https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/card_school.jpg" width="170" style="margin-top:6px" alt="학교 늘봄·방과후"></a><a href="https://xn--od1bqqv8i85hml3aulb.kr/pages/find-academy.html" target="_blank"><img src="https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@f6df8966c863bac95e2c411beaddf2bd7c85e613/blog/naver/card_parent.jpg" width="170" style="margin-top:6px" alt="교육기관 찾기"></a></div>

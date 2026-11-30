@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30b",
+ "version": "2026-11-30c",
  "_설명": "각 사이트 글쓰기 화면을 어떻게 누를지 적은 파일입니다. 사이트 화면이 바뀌면 이 파일만 고치면 됩니다. any 안의 후보를 위에서부터 차례로 찾습니다. publish:true 단계는 시험 모드에서 누르지 않습니다.",
  "blog": {
   "steps": [
@@ -517,85 +517,73 @@
   "steps": [
    {
     "do": "goto",
-    "url": "https://admin.blog.naver.com/{naver_blog_id}/config/blog",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}",
     "settle": 5000,
-    "note": "블로그 정보 화면 열기"
-   },
-   {
-    "do": "frame",
-    "any": [
-     "css=iframe#papermain",
-     "css=iframe[name=papermain]"
-    ],
-    "optional": true,
-    "note": "설정 영역"
+    "note": "관리 화면 열기"
    },
    {
     "do": "fill",
+    "anyframe": true,
     "any": [
      "xpath=//*[normalize-space(text())='블로그명']/following::input[not(@type) or @type='text'][1]",
-     "label=블로그명",
-     "css=input#blogName",
-     "css=input[name=blogName]",
-     "css=input[name*=blogName i]",
-     "css=input[name*=title i]"
+     "label=블로그명"
     ],
     "value": "{blog_name}",
+    "events": true,
     "optional": true,
     "note": "블로그명 입력"
    },
    {
     "do": "fill",
+    "anyframe": true,
     "any": [
      "xpath=//*[normalize-space(text())='별명']/following::input[not(@type) or @type='text'][1]",
-     "label=별명",
-     "css=input#nickName",
-     "css=input[name=nickName]",
-     "css=input[name*=nick i]"
+     "label=별명"
     ],
     "value": "{nickname}",
+    "events": true,
     "optional": true,
     "note": "별명 입력"
    },
    {
     "do": "fill",
+    "anyframe": true,
     "any": [
      "xpath=//*[normalize-space(text())='소개글']/following::textarea[1]",
-     "label=소개글",
-     "css=textarea#blogDirectoryDesc",
-     "css=textarea[name*=intro i]",
-     "css=textarea[name*=desc i]",
-     "css=textarea@first"
+     "label=소개글"
     ],
     "value": "{intro}",
+    "events": true,
     "optional": true,
     "note": "소개글 입력"
    },
    {
-    "do": "upload",
+    "do": "upload_click",
+    "anyframe": true,
     "any": [
-     "css=input[type=file][accept*=image]",
-     "css=input[type=file]"
+     "xpath=(//*[normalize-space(text())='블로그 프로필 이미지']/following::*[normalize-space(text())='등록'])[1]"
     ],
+    "file": "profile.jpg",
     "optional": true,
-    "after": 4000,
-    "note": "블로그 프로필 이미지"
+    "note": "프로필 이미지 등록"
    },
    {
-    "do": "guide",
-    "title": "네이버 블로그 꾸미기 1/4 — 블로그 정보",
-    "text": "자동 입력 결과를 확인해 주세요. 비어 있거나 예전 값이면 아래 값으로 직접 바꿔 주세요.\n\n블로그명: {blog_name}\n별명: {nickname}\n소개글: {intro}\n프로필 이미지: 열린 폴더의 profile.jpg\n\n※ 이 창의 [확인]은 '다음 단계로'입니다.\n  [🎨 네이버 블로그 꾸미기]로 실행했다면 다음에 화면 아래 초록 [확인]이 자동으로 눌려 저장됩니다.\n  [🧪 꾸미기 시험]은 저장하지 않습니다.",
-    "open_kit": true,
-    "note": "블로그 정보 확인(대표님)"
+    "do": "upload_click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[normalize-space(text())='모바일앱 커버 이미지']/following::*[normalize-space(text())='등록'])[1]"
+    ],
+    "file": "cover_mobile.jpg",
+    "optional": true,
+    "note": "모바일 커버 이미지 등록"
    },
    {
     "do": "click",
+    "anyframe": true,
     "any": [
-     "css=#saveBtn",
-     "css=a:has-text('확인') >> nth=-1",
-     "role=button[name=확인]",
-     "css=input[type=submit][value=확인]",
-     "css=button:has-text('확인')@last",
+     "xpath=(//*[self::a or self::button or self::span][normalize-space(.)='확인'])[last()]",
+     "xpath=(//input[@value='확인' or @alt='확인'])[last()]",
+     "xpath=(//img[@alt='확인'])[last()]",
      "text=확인@last"
     ],
     "publish": true,
@@ -604,30 +592,205 @@
     "note": "블로그 정보 저장"
    },
    {
+    "do": "guide",
+    "title": "네이버 블로그 꾸미기 1/5 — 블로그 정보",
+    "text": "블로그 정보 화면입니다. 아래처럼 바뀌었는지 확인해 주세요.\n안 바뀐 칸은 직접 고친 뒤 맨 아래 초록 [확인]을 눌러 저장해 주세요.\n\n블로그명: {blog_name}\n별명: {nickname}\n소개글: {intro}\n프로필 이미지: profile.jpg / 모바일앱 커버: cover_mobile.jpg (열린 폴더)\n\n※ 이 알림창의 [확인]은 '다음 단계로'입니다.",
+    "open_kit": true,
+    "note": "블로그 정보 확인"
+   },
+   {
     "do": "mainframe",
     "note": "화면 전환"
    },
    {
-    "do": "guide",
-    "url": "https://admin.blog.naver.com/{naver_blog_id}/config/category",
-    "title": "네이버 블로그 꾸미기 2/4 — 카테고리",
-    "text": "카테고리 관리 화면입니다. 글 41개가 있으니 '삭제'하지 말고 이름만 바꿔 주세요.\n(카테고리 클릭 → 오른쪽 '카테고리명' 수정)\n\n누비다플랫폼 소개 → ⑤ 누비다 소식\n교육활동 → ② 학교·늘봄 수업\n교육프로그램 → ① 원장님 운영 노트\n교육자료 → ④ 무료 자료\n[+카테고리 추가] → ③ 아이들의 작품\n\n순서는 '위/아래' 버튼으로 ①~⑤ 맞춘 뒤 맨 아래 초록 [확인]을 눌러 저장하세요.\n이 창의 [확인]은 '다음 단계로'입니다.",
-    "note": "카테고리 안내"
+    "do": "goto",
+    "url": "https://admin.blog.naver.com/{naver_blog_id}",
+    "settle": 4000,
+    "note": "관리 화면"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=메뉴·글·동영상 관리"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "메뉴·글·동영상 관리"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='메뉴 관리']/following::a[normalize-space(.)='블로그'][1]"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "카테고리 화면"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'교육프로그램')]"
+    ],
+    "optional": true,
+    "after": 800,
+    "note": "'교육프로그램' 선택"
+   },
+   {
+    "do": "fill",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='카테고리명']/following::input[not(@type) or @type='text'][1]"
+    ],
+    "value": "① 원장님 운영 노트",
+    "events": true,
+    "optional": true,
+    "note": "→ ① 원장님 운영 노트"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'교육활동')]"
+    ],
+    "optional": true,
+    "after": 800,
+    "note": "'교육활동' 선택"
+   },
+   {
+    "do": "fill",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='카테고리명']/following::input[not(@type) or @type='text'][1]"
+    ],
+    "value": "② 학교·늘봄 수업",
+    "events": true,
+    "optional": true,
+    "note": "→ ② 학교·늘봄 수업"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'교육자료')]"
+    ],
+    "optional": true,
+    "after": 800,
+    "note": "'교육자료' 선택"
+   },
+   {
+    "do": "fill",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='카테고리명']/following::input[not(@type) or @type='text'][1]"
+    ],
+    "value": "④ 무료 자료",
+    "events": true,
+    "optional": true,
+    "note": "→ ④ 무료 자료"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[starts-with(normalize-space(text()),'누비다플랫폼 소개')]"
+    ],
+    "optional": true,
+    "after": 800,
+    "note": "'누비다플랫폼 소개' 선택"
+   },
+   {
+    "do": "fill",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='카테고리명']/following::input[not(@type) or @type='text'][1]"
+    ],
+    "value": "⑤ 누비다 소식",
+    "events": true,
+    "optional": true,
+    "note": "→ ⑤ 누비다 소식"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=카테고리 추가"
+    ],
+    "optional": true,
+    "after": 1000,
+    "note": "카테고리 추가"
+   },
+   {
+    "do": "fill",
+    "anyframe": true,
+    "any": [
+     "xpath=//*[normalize-space(text())='카테고리명']/following::input[not(@type) or @type='text'][1]"
+    ],
+    "value": "③ 아이들의 작품",
+    "events": true,
+    "optional": true,
+    "note": "→ ③ 아이들의 작품"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "xpath=(//*[self::a or self::button or self::span][normalize-space(.)='확인'])[last()]",
+     "xpath=(//input[@value='확인' or @alt='확인'])[last()]",
+     "xpath=(//img[@alt='확인'])[last()]",
+     "text=확인@last"
+    ],
+    "publish": true,
+    "optional": true,
+    "after": 4000,
+    "note": "카테고리 저장"
    },
    {
     "do": "guide",
+    "title": "네이버 블로그 꾸미기 2/5 — 카테고리",
+    "text": "카테고리가 아래처럼 바뀌었는지 확인해 주세요. (글 41개가 있으니 '삭제'는 하지 마세요)\n\n교육프로그램 → ① 원장님 운영 노트\n교육활동 → ② 학교·늘봄 수업\n(새로 추가) ③ 아이들의 작품\n교육자료 → ④ 무료 자료\n누비다플랫폼 소개 → ⑤ 누비다 소식\n\n안 바뀐 것은 카테고리를 클릭 → 오른쪽 '카테고리명'을 고치고,\n순서는 '위/아래/맨위' 버튼으로 ①~⑤ 맞춘 뒤 맨 아래 초록 [확인]을 눌러 주세요.\n점선(구분선)은 지워도 됩니다.",
+    "note": "카테고리 확인"
+   },
+   {
+    "do": "guide",
+    "title": "네이버 블로그 꾸미기 3/5 — 상단 메뉴",
+    "text": "왼쪽 '상단메뉴 설정'을 눌러 주세요.\n\n· 메뉴사용: 프롤로그 끄기, 지도 끄기, 서재 끄기 (블로그만 사용)\n· 상단 메뉴 지정: 왼쪽 목록에서 ①, ②, ③, ④를 하나씩 선택 → [선택▶] (최대 4개)\n· 맨 아래 초록 [확인]\n\n→ 티스토리처럼 블로그 위쪽에 메뉴 4개가 나란히 보입니다.",
+    "note": "상단 메뉴 안내"
+   },
+   {
+    "do": "mainframe",
+    "note": "화면 전환"
+   },
+   {
+    "do": "goto",
     "url": "https://admin.blog.naver.com/{naver_blog_id}",
-    "title": "네이버 블로그 꾸미기 3/4 — 스킨·타이틀",
-    "text": "꾸미기 설정 → 스킨 선택에서 흰 배경의 단색 스킨을 고르고,\n꾸미기 설정 → 세부 디자인 설정(리모콘) → 타이틀에서\n이미지 사용 → 열린 폴더의 title_966x300.jpg 를 올린 뒤 '블로그 제목 표시'는 끄고 [적용]해 주세요.\n포인트 색은 #4F46E5 입니다.",
+    "settle": 4000,
+    "note": "관리 화면"
+   },
+   {
+    "do": "click",
+    "anyframe": true,
+    "any": [
+     "text=꾸미기 설정"
+    ],
+    "optional": true,
+    "after": 3000,
+    "note": "꾸미기 설정"
+   },
+   {
+    "do": "guide",
+    "title": "네이버 블로그 꾸미기 4/5 — 스킨·타이틀",
+    "text": "① 스킨 선택: '라인'(흰 배경, 깔끔한 글 목록)을 고르고 아래 [스킨 적용]\n② 왼쪽 '타이틀 꾸미기' (또는 세부 디자인 설정 → 타이틀):\n   · 이미지 직접등록 → 열린 폴더의 title_966x300.jpg\n   · 높이 300, '블로그 제목' 표시 끄기 → [적용]\n③ 세부 디자인 설정에서 전체 박스 색은 흰색, 포인트 색 #4F46E5\n\n→ 티스토리 첫 화면과 같은 연보라 배너가 블로그 맨 위에 보입니다.",
     "open_kit": true,
     "note": "스킨·타이틀 안내"
    },
    {
     "do": "guide",
-    "url": "https://admin.blog.naver.com/{naver_blog_id}",
-    "title": "네이버 블로그 꾸미기 4/4 — 레이아웃·상담 배너",
-    "text": "꾸미기 설정 → 레이아웃·위젯 설정에서\n· 레이아웃: 본문 + 오른쪽 사이드바\n· 위젯: 프로필, 카테고리, 검색, 인기글만 켜기\n· 위젯 직접등록: 폴더의 '상담배너_위젯코드.txt' 안내대로 등록\n마지막에 [적용]을 눌러 주세요.",
-    "open_kit": true,
+    "title": "네이버 블로그 꾸미기 5/5 — 레이아웃·상담 위젯",
+    "text": "왼쪽 '레이아웃·위젯 설정':\n· 레이아웃: 본문 왼쪽 + 사이드바 오른쪽 (1단 사이드바)\n· 위젯: 프로필, 카테고리, 검색만 켜고 나머지(방문자·이웃·태그 등) 끄기\n· 오른쪽 아래 [+위젯 직접등록] → 열린 메모장의 코드를 그대로 붙여넣기\n  (상담 배너 + 원장님/학교/학부모 바로가기 카드 3개)\n· '누비다 상담' 위젯을 사이드바 맨 위로 끌어다 놓고 [적용]\n\n다 하셨으면 블로그 첫 화면을 캡처해 Claude에게 보내 주세요.",
+    "open_file": "상담배너_위젯코드.txt",
     "note": "레이아웃·위젯 안내"
    }
   ]
