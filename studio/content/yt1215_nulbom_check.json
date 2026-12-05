@@ -1,0 +1,47 @@
+{
+  "id": "yt1215_nulbom_check",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "늘봄학교 프로그램",
+  "hook": "늘봄 프로그램,\n<em>3월에 찾으면</em> 늦어요",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/panda_c.png",
+      "text": "학교 안에서 운영하는 늘봄 프로그램 체크리스트",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/classroom_a.jpg",
+      "text": "학년·일정에 맞춘 차시 구성(예: 1·2·4·8차시)",
+      "sec": 3.2,
+      "title": "차시",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/keyboard_parts.jpg",
+      "text": "1인 1세트인지, 모둠인지 정해 두기",
+      "sec": 3.2,
+      "title": "교구",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/class_make.jpg",
+      "text": "조립·배선 안전 수칙은 첫 차시에",
+      "sec": 3.2,
+      "title": "안전",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table2.jpg",
+      "text": "작품을 가져갈지, 전시할지 미리 정하기",
+      "sec": 3.2,
+      "title": "준비물·작품",
+      "raw": true
+    }
+  ],
+  "end_text": "학교 안 늘봄 프로그램<br><em>지금 준비하세요</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #늘봄학교 #방과후AI수업 #초등진로체험",
+  "caption": "늘봄학교 프로그램, 3월에 찾으면 늦어요 🏫\n\n학교 안에서 운영할 때 체크리스트\n✔ 차시: 학년·일정에 맞춘 구성(예: 1·2·4·8차시)\n✔ 교구: 1인 1세트 / 모둠\n✔ 안전: 조립·배선 수칙은 첫 차시에\n✔ 작품: 가져갈지, 전시할지\n\n💾 2027 계획서용으로 저장해 두세요\n선생님 학교는 교구를 1인 1세트로 하세요, 모둠으로 하세요?\n\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870"
+}

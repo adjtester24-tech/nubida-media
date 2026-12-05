@@ -1,0 +1,47 @@
+{
+  "id": "yt1208_school",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "늘봄학교 프로그램",
+  "hook": "늘봄 AI 수업,\n<em>학년마다 똑같이</em> 하나요?",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "2027 늘봄·방과후 계획서용 학년별 구성 예시",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/kids_wood.jpg",
+      "text": "우드 메이커 조립, 빛이 나는 작품 완성",
+      "sec": 3.2,
+      "title": "1~2학년 · 손으로 만들기",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "블록 코딩으로 불빛·소리·모터 제어",
+      "sec": 3.2,
+      "title": "3~4학년 · 움직이게 하기",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/robotcars.jpg",
+      "text": "아두이노 로봇카, 센서 쓰는 스마트팜·스마트하우스",
+      "sec": 3.2,
+      "title": "5~6학년 · 문제 해결하기",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/cad_screen.jpg",
+      "text": "도입 → 만들기 → 코딩 → 발표",
+      "sec": 3.2,
+      "title": "한 차시 흐름",
+      "raw": true
+    }
+  ],
+  "end_text": "학년과 일정에 맞춘<br><em>늘봄·방과후 AI 수업</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #늘봄학교 #방과후AI수업 #초등교사",
+  "caption": "늘봄학교 프로그램·방과후 AI 수업, 학년마다 똑같이 하고 계신가요? 📌\n\n1~2학년 손으로 만들기 · 3~4학년 움직이게 하기 · 5~6학년 문제 해결하기 (구성 예시)\n한 차시 흐름: 도입 → 만들기 → 코딩 → 발표\n\n💾 2027 계획서 쓰실 때 다시 보도록 저장해 두세요\n선생님 학교는 몇 학년 프로그램이 가장 고민이세요?\n\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870"
+}

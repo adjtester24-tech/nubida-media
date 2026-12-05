@@ -234,6 +234,7 @@ ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv4
 def end_card(spec, tmp, sec=3.0):
     aud = spec.get("audience")
     k = ("💬 카카오톡 '누비다플랫폼'<br>📞 " + BRAND["phone"]) if aud != "학부모" else "💬 카카오톡 '누비다플랫폼'<br>🏠 홈페이지 → 교육기관 찾기"
+    if spec.get("end_k"): k = e(spec["end_k"])  # 대상별 CTA 직접 지정(예: 학교·기관)
     png = tmp / "end.png"
     shot(f'<div class="end"><h3>{e(spec.get("end_text","직접 만들고<br><em>코딩으로 움직이는</em> 수업"))}</h3><div class="k">{k}</div></div>', png, transparent=False)
     mp4 = tmp / "end.mp4"
@@ -295,7 +296,7 @@ def smart_crop(im, margin=0.07):
     x0 = min(max(0, cx - w / 2), W - w); y0 = min(max(0, cy - h / 2), H - h)
     box = tuple(int(v / sc) for v in (x0, y0, x0 + w, y0 + h)); return im.crop(box)
 
-def scene_base(photo, cutout, dst, light=True):
+def scene_base(photo, cutout, dst, light=True, raw=False):
     """깔끔한 배경 + 사진 카드(둥근 모서리·그림자) 1188x2112 (줌 여유 10%)"""
     import numpy as np
     from PIL import Image, ImageDraw, ImageFilter
@@ -304,7 +305,7 @@ def scene_base(photo, cutout, dst, light=True):
     c1, c2 = (np.array([248, 247, 252]), np.array([226, 224, 240])) if light else (np.array([28, 32, 64]), np.array([11, 16, 35]))
     bg = Image.fromarray((c1 + (c2 - c1) * np.clip(d * 1.7, 0, 1)[..., None]).astype(np.uint8))
     im = enhance(photo, cutout)
-    if not cutout: im = smart_crop(im)
+    if not cutout and not raw: im = smart_crop(im)
     box_w, box_h = 1000, 1000; im.thumbnail((box_w, box_h), Image.LANCZOS)
     px, py = (W - im.width) // 2, 520 + (box_h - im.height) // 2
     sh = Image.new("L", (W, Hh), 0); dr = ImageDraw.Draw(sh)
@@ -392,7 +393,7 @@ def build_reel(spec, od):
     for i, sc in enumerate(spec["scenes"]):
         sec = float(sc.get("sec", 3))
         if clips and clips[i][1]: sec = max(sec, adur(clips[i][1]) + 0.6)
-        base = tmp / f"b{i}.jpg"; scene_base(sc["photo"], sc.get("cutout", False), base, light)
+        base = tmp / f"b{i}.jpg"; scene_base(sc["photo"], sc.get("cutout", False), base, light, sc.get("raw", False))
         ink = "#0B1023" if light else "#fff"
         em = "" if not light else '<style>.hook em{color:#6D28D9!important}</style>'
         hook = (f'{em}<div class="hook" style="color:{ink};text-shadow:none"><span class="tagb">{e(spec.get("tag","NUBIDA"))}</span><br>{e(spec["hook"])}</div>' if i == 0

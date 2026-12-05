@@ -1,0 +1,48 @@
+{
+  "id": "yt1216_robotcar",
+  "type": "reel",
+  "audience": "학부모",
+  "tag": "수업 현장",
+  "hook": "화면 속 자동차 말고,\n<em>직접 달리는</em> 로봇카",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cards/robotcar_run.jpg",
+      "text": "아이들이 만든 아두이노 로봇카",
+      "sec": 2.8,
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "바퀴와 모터를 하나씩 연결하고",
+      "sec": 3.2,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "코드를 바꿔 속도와 방향을 정해요",
+      "sec": 3.2,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/class_robot.jpg",
+      "text": "직접 달려 보며 고쳐 나가요",
+      "sec": 3.2,
+      "title": "실험",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/robotcars.jpg",
+      "text": "고친 로봇카, 이번엔 끝까지 갈까요?",
+      "sec": 3.2,
+      "title": "다시 출발!",
+      "raw": true
+    }
+  ],
+  "end_text": "직접 만들고<br><em>코딩으로 움직이는</em> 수업",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #초등코딩 #아두이노 #코딩수업",
+  "caption": "초등 코딩, 화면 속 자동차 말고 직접 달리는 로봇카 🚗\n\n조립하고 → 코드를 바꿔 속도와 방향을 정하고 → 달려 보며 고쳐 나가는 수업 현장이에요.\n\n아이가 만든 로봇카라면 어디까지 달리게 해 보고 싶으세요?\n\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870"
+}

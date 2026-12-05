@@ -1,0 +1,46 @@
+{
+  "id": "yt1218_cafe",
+  "type": "reel",
+  "audience": "학부모",
+  "tag": "메이커 교육",
+  "hook": "화면 속 카페 말고,\n<em>손으로 조립한</em> 무인카페",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "아이들이 만든 AI 무인카페",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/hand_cafe.jpg",
+      "text": "나무 조각을 하나씩 맞추고",
+      "sec": 3.2,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/wood_gear.jpg",
+      "text": "톱니와 바퀴를 직접 끼워요",
+      "sec": 3.2,
+      "title": "움직이는 부품",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "코드를 바꿔 작품을 움직여요",
+      "sec": 3.2,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "우리 아이 카페의 첫 메뉴, 뭐로 할까요?",
+      "sec": 3.2,
+      "title": "첫 메뉴는?"
+    }
+  ],
+  "end_text": "직접 만들고<br><em>코딩으로 움직이는</em> 수업",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #초등코딩 #AI교육 #부산초등",
+  "caption": "메이커 교육, 화면 속 카페 말고 손으로 조립한 AI 무인카페 ☕\n\n나무 조각을 맞추고, 톱니와 바퀴를 끼우고, 코드를 바꿔 움직여요.\n\n우리 아이 카페라면 첫 메뉴는 뭐로 할까요? 댓글로 알려 주세요.\n\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870"
+}

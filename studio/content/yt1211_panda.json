@@ -1,0 +1,46 @@
+{
+  "id": "yt1211_panda",
+  "type": "reel",
+  "audience": "학부모",
+  "tag": "초등 코딩",
+  "hook": "화면 속 식물 말고,\n<em>손으로 만든</em> 화분 친구",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/panda_c.png",
+      "text": "판다 스마트팜 완성!",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "나무 조각을 하나씩 맞추고",
+      "sec": 3.2,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "센서와 코딩을 연결해요",
+      "sec": 3.2,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table2.jpg",
+      "text": "막혀도 다시 고쳐 보며 완성해요",
+      "sec": 3.2,
+      "title": "끝까지 완성",
+      "raw": true
+    },
+    {
+      "photo": "assets/panda_c.png",
+      "text": "이 화분 친구, 이름을 지어 주세요",
+      "sec": 3.2,
+      "title": "이름 지어 주세요"
+    }
+  ],
+  "end_text": "직접 만들고<br><em>코딩으로 움직이는</em> 수업",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #초등코딩 #부산초등 #AI교육",
+  "caption": "초등 코딩, 화면 속 식물 말고 손으로 만든 화분 친구 🌱\n\n판다 스마트팜 — 나무 조각을 조립하고, 센서와 코딩을 연결해 진짜 식물을 키워요.\n\n우리 아이라면 이 화분 친구에게 어떤 이름을 붙일까요? 댓글로 알려 주세요.\n\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870"
+}

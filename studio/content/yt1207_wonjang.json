@@ -1,0 +1,45 @@
+{
+  "id": "yt1207_wonjang",
+  "type": "reel",
+  "audience": "원장",
+  "tag": "공부방 코딩 수업",
+  "hook": "\"여기 코딩도 해요?\"\n<em>이제 \"네\"</em>라고 답하세요",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "공부방·교습소 상담에서 자주 듣는 질문",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/C04.jpg",
+      "text": "코딩을 몰라도 연수부터 시작해요",
+      "sec": 3.2,
+      "title": "STEP 1 원장님 연수"
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "차시별 수업안과 교구를 함께 준비해요",
+      "sec": 3.2,
+      "title": "STEP 2 수업안·교구",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table2.jpg",
+      "text": "출결·포트폴리오는 운영 플랫폼에서",
+      "sec": 3.2,
+      "title": "STEP 3 운영 플랫폼",
+      "raw": true
+    },
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "전화 상담 → 면접 → 프로그램 설명 → 계약",
+      "sec": 3.2,
+      "title": "도입 절차"
+    }
+  ],
+  "end_text": "공부방 새 과목<br><em>AI·메이커 수업</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소 #코딩교육",
+  "caption": "공부방 코딩 수업, \"여기 코딩도 해요?\"에 이제 \"네\"라고 답하세요 💬\n\nSTEP 1 원장님 연수 — 코딩을 몰라도 시작해요\nSTEP 2 차시별 수업안·교구 함께 준비\nSTEP 3 출결·포트폴리오는 운영 플랫폼에서\n\n원장님 센터에서는 상담 때 어떤 질문을 제일 많이 받으세요? 댓글로 알려 주세요.\n\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870"
+}

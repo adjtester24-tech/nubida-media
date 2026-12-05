@@ -1,0 +1,47 @@
+{
+  "id": "yt1219_inquiry",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "늘봄·방과후 수업 문의",
+  "hook": "학교 수업 문의,\n<em>세 가지만</em> 알려 주세요",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cards/robotcars.jpg",
+      "text": "늘봄·방과후·진로 체험·동아리 수업 문의",
+      "sec": 2.8,
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/classroom_a.jpg",
+      "text": "학년에 맞춰 난이도를 정해요",
+      "sec": 3.2,
+      "title": "① 학교 · 학년",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/cad_screen.jpg",
+      "text": "1·2·4·8차시 등 일정에 맞춰 구성해요",
+      "sec": 3.2,
+      "title": "② 희망 일정 · 회차",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/class_robot.jpg",
+      "text": "인원에 맞춰 교구를 준비해 가요",
+      "sec": 3.2,
+      "title": "③ 참여 인원",
+      "raw": true
+    },
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "학년과 일정에 맞는 수업안을 안내해 드려요",
+      "sec": 3.2,
+      "title": "수업안 안내"
+    }
+  ],
+  "end_text": "늘봄·방과후·진로 체험<br><em>수업 상담</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #늘봄학교 #초등진로체험 #방과후",
+  "caption": "늘봄학교 프로그램·초등 진로체험 수업 문의, 세 가지만 알려 주세요 ✏️\n\n① 학교 · 학년 ② 희망 일정 · 회차 ③ 참여 인원\n학년과 일정에 맞는 수업안을 안내해 드려요.\n\n선생님은 외부 프로그램 고를 때 무엇을 가장 먼저 확인하세요?\n\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870"
+}

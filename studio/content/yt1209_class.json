@@ -1,0 +1,46 @@
+{
+  "id": "yt1209_class",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "늘봄 메이커 수업 현장",
+  "hook": "화면만 보는 코딩 말고,\n<em>손으로</em> 완성해요",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "오늘의 완성품: AI 무인카페",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/classroom_a.jpg",
+      "text": "오늘 만들 작품이 어떻게 움직이는지",
+      "sec": 3.2,
+      "title": "① 원리 알기",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/class_make.jpg",
+      "text": "설명서를 보며 한 조각씩",
+      "sec": 3.2,
+      "title": "② 직접 조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_cafe.jpg",
+      "text": "코드를 바꿔 작품을 움직여요",
+      "sec": 3.2,
+      "title": "③ 코딩으로 움직이기",
+      "raw": true
+    },
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "완성한 작품은 아이 손에",
+      "sec": 3.2,
+      "title": "④ 내 작품 완성"
+    }
+  ],
+  "end_text": "교실에서 바로 하는<br><em>AI·메이커 수업</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #늘봄학교 #방과후 #메이커동아리",
+  "caption": "화면만 보는 코딩 말고, 손으로 완성하는 늘봄·방과후 메이커 수업 🏫\n\n① 원리 알기 ② 직접 조립 ③ 코딩으로 움직이기 ④ 내 작품 완성\n\n선생님 수업에서는 ①~④ 중 어느 단계에 시간이 가장 많이 드세요?\n\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870"
+}

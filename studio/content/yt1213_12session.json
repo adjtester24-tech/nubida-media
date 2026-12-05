@@ -1,0 +1,47 @@
+{
+  "id": "yt1213_12session",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "메이커 동아리",
+  "hook": "메이커 프로그램 12차시,\n<em>그대로 옮겨</em> 쓰세요",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "토요일·방학 메이커 프로그램 묶음표 예시",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "도구 안전 수칙 → 우드 작품 조립",
+      "sec": 3.2,
+      "title": "1~3차시 · 조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "블록 코딩으로 불빛·소리·모터",
+      "sec": 3.2,
+      "title": "4~6차시 · 코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/robotcar_run.jpg",
+      "text": "센서를 붙여 스스로 움직이게",
+      "sec": 3.2,
+      "title": "7~9차시 · 센서",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table.jpg",
+      "text": "내 작품 완성 · 소개 · 전시",
+      "sec": 3.2,
+      "title": "10~12차시 · 발표",
+      "raw": true
+    }
+  ],
+  "end_text": "계획서에 바로 옮기는<br><em>12차시 묶음표</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #메이커동아리 #방과후AI수업 #창의적체험활동",
+  "caption": "메이커 동아리·방과후 AI 수업 12차시, 계획서에 그대로 옮겨 쓰세요 📌\n\n1~3차시 조립(안전 수칙 먼저) · 4~6차시 코딩 · 7~9차시 센서 · 10~12차시 작품 발표 (구성 예시)\n학부모 안내: 작품 사진은 얼굴 없이 작품 중심으로 공유\n\n💾 저장해 두고 계획서 쓸 때 꺼내 보세요\n선생님 학교는 몇 차시 단위로 운영하세요?\n\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870"
+}
