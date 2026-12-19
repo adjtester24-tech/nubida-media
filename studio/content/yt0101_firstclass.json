@@ -1,0 +1,46 @@
+{
+  "id": "yt0101_firstclass",
+  "type": "reel",
+  "audience": "원장",
+  "tag": "메이커 교육",
+  "hook": "새해 첫 수업,\n<em>화면 말고 손으로</em>",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "2027 첫 메이커 수업, 손으로 완성해요",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/kids_table.jpg",
+      "text": "부품을 펼치고",
+      "sec": 3.2,
+      "title": "수업 현장",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_cafe.jpg",
+      "text": "나무 조각을 맞추고",
+      "sec": 3.2,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "코드를 바꿔 움직여요",
+      "sec": 3.2,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "올해 아이가 처음 만들 작품은 뭘까요?",
+      "sec": 3.2,
+      "title": "다시 보기"
+    }
+  ],
+  "end_text": "직접 만들고<br><em>코딩으로 움직이는</em> 수업",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #초등코딩 #AI교육 #부산초등",
+  "caption": "메이커 교육, 새해 첫 수업은 화면 말고 손으로 ☕\n\n부품을 펼치고, 나무 조각을 맞추고, 코드를 바꿔 움직여요.\n\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870\n올해 아이가 처음 만들어 보고 싶은 작품은 무엇인가요?"
+}

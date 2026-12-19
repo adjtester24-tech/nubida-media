@@ -1,0 +1,46 @@
+{
+  "id": "yt1230_parentqa",
+  "type": "reel",
+  "audience": "학부모",
+  "tag": "초등 코딩",
+  "hook": "초등 코딩,\n<em>몇 학년부터</em> 할까요?",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "올해 학부모님이 가장 많이 물은 질문 3가지",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/kids_wood.jpg",
+      "text": "만드는 수업은 저학년부터 가능해요",
+      "sec": 3.2,
+      "title": "Q. 몇 학년부터?",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "조립부터 시작해 코드를 조금씩 바꿔요",
+      "sec": 3.2,
+      "title": "Q. 코딩 처음인데?",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table2.jpg",
+      "text": "카카오톡 '누비다플랫폼'으로 물어보세요",
+      "sec": 3.2,
+      "title": "Q. 어디서 배워요?",
+      "raw": true
+    },
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "우리 아이는 무엇이 제일 궁금할까요?",
+      "sec": 3.2,
+      "title": "다시 보기"
+    }
+  ],
+  "end_text": "나이보다 먼저<br><em>만들어 본 경험</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #초등코딩 #AI교육 #부산초등",
+  "caption": "초등 코딩, 몇 학년부터 할까요? 올해 학부모님 질문 3가지 🙋\n\nQ. 몇 학년부터? → 손으로 만드는 수업은 저학년부터 가능해요\nQ. 코딩 처음인데? → 조립부터 시작해 코드를 조금씩 바꿔요\nQ. 어디서? → 카카오톡으로 물어보세요\n\n💾 저장해 두고 필요할 때 보세요\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870\n우리 아이 코딩, 가장 궁금하셨던 건 무엇이었나요?"
+}

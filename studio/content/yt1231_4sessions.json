@@ -1,0 +1,47 @@
+{
+  "id": "yt1231_4sessions",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "도서관 방학 프로그램",
+  "hook": "도서관 방학 특강,\n<em>4회 구성표</em> 그대로",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "도서관·수련관 겨울 특강 4회 구성 예시",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "안전 수칙 → 첫 작품 조립",
+      "sec": 3.2,
+      "title": "1회 · 조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "블록 코딩으로 불빛·소리",
+      "sec": 3.2,
+      "title": "2회 · 코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/robotcar_run.jpg",
+      "text": "모터·센서로 작품 움직이기",
+      "sec": 3.2,
+      "title": "3회 · 움직이기",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table.jpg",
+      "text": "회차마다 완성품 1개 · 작품 소개",
+      "sec": 3.2,
+      "title": "4회 · 발표",
+      "raw": true
+    }
+  ],
+  "end_text": "공고문에 바로 옮기는<br><em>4회 구성표</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #도서관프로그램 #청소년수련관 #초등진로체험",
+  "caption": "도서관 방학 프로그램·청소년수련관 프로그램, 4회 구성표 그대로 쓰세요 📋\n\n1회 조립 · 2회 코딩 · 3회 움직이기 · 4회 발표 (구성 예시)\n1~3학년 / 4~6학년 두 반으로 나누고, 회차마다 완성품 1개가 남게 구성해요. 정원은 기관에 맞춰요.\n\n💾 저장해 두고 공고문 쓸 때 꺼내 보세요\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870\n담당자님 기관은 방학 특강을 몇 회차로 운영하세요?"
+}

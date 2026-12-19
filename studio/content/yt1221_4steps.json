@@ -1,0 +1,47 @@
+{
+  "id": "yt1221_4steps",
+  "type": "reel",
+  "audience": "원장",
+  "tag": "공부방 창업",
+  "hook": "새 과목 도입,\n<em>상담부터 수업까지</em> 4단계",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "공부방 창업·교습소 새 과목, 이렇게 시작해요",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/keyboard_parts.jpg",
+      "text": "궁금한 점부터 편하게 물어보세요",
+      "sec": 3.2,
+      "title": "1 · 전화 상담",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table2.jpg",
+      "text": "운영 방향을 함께 이야기해요",
+      "sec": 3.2,
+      "title": "2 · 면접",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "수업 · 교구 · 운영 플랫폼 안내",
+      "sec": 3.2,
+      "title": "3 · 프로그램 설명",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_wood.jpg",
+      "text": "연수 후 바로 수업 시작",
+      "sec": 3.2,
+      "title": "4 · 계약·수업 시작",
+      "raw": true
+    }
+  ],
+  "end_text": "상담했다고 바로 계약 아니에요<br><em>설명부터 들어 보세요</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소새과목 #방학특강",
+  "caption": "공부방 창업·교습소 새 과목, 상담부터 수업 시작까지 4단계 🚀\n\n전화 상담 → 면접 → 프로그램 설명 → 계약·수업 시작\n상담했다고 바로 계약하지 않아도 됩니다.\n\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870\n원장님은 새 과목을 고를 때 무엇부터 확인하세요?"
+}
