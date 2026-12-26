@@ -1,4 +1,4 @@
-# 누비다 SNS 매일 게시 일정 (11/28~1/2)
+# 누비다 SNS 매일 게시 일정 (11/28~1/9)
 # 이 파일을 고치면 다음 실행부터 반영된다.
 
 [인스타] [페이스북] [스레드] 목록에서 오늘 날짜 항목만 처리한다. 오늘 날짜가 없는 채널은 건너뛴다. 셋 다 없으면 메시지 없이 끝낸다.
@@ -365,8 +365,105 @@ https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@a8722181fb71dad25ecae8
 
 #누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리
 
+=== 1/3(일) 5장 ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_1.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_2.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_3.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_4.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_5.jpg
+---
+도서관·청소년수련관 방학 프로그램, 세 가지 운영형 중 고르세요 📌
 
-[페이스북] (11/28~1/2 매일)
+토요일 4회형 — 회차마다 완성품 1개, 마지막 회차 발표
+2일 집중형 — 1일차 안전·조립·코딩 → 2일차 완성·발표·전시
+90분 1회 체험형 — 작품 하나 완성해 가져가기
+과정 이름에 미션을 붙이면 고르기 쉬워요(예: 불 켜지는 우리 집 설계단).
+
+💾 저장해 두고, 방학 프로그램 담당자님께 보내 주세요
+📞 기관·대상·희망 일정을 알려 주세요 → 010-2772-7870
+담당자님 기관은 어떤 운영형이 가장 맞으세요?
+
+#누비다AI미래교육연구소 #메이커교육 #도서관프로그램 #청소년수련관 #초등진로체험
+
+=== 1/4(월) (스토리) ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/stories/st_0104.jpg
+---
+(스토리 — 캡션 없음)
+
+=== 1/5(화) 릴스 ===
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0105_grade.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0105_grade_cover.jpg
+---
+초등 코딩 몇 학년부터? 답: 손으로 만드는 메이커는 저학년부터예요 🙋
+
+부품을 맞추고 → 코드를 조금씩 바꿔 보고 → 내 손으로 움직이게.
+나이보다 '만들어 본 경험'이 먼저예요.
+
+📤 같은 고민 하는 학부모님께 보내 주세요
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870
+우리 아이는 처음 '만들기'를 몇 살에 해 봤나요?
+
+#누비다AI미래교육연구소 #메이커교육 #초등코딩 #AI교육 #부산초등
+
+=== 1/6(수) 5장 ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_1.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_2.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_3.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_4.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_5.jpg
+---
+늘봄학교 프로그램·겨울 과정, '예비 ○학년' 기준으로 고르는 메이커 과정 메뉴 📌
+
+1~2월 과정은 새 학년 기준 학년 구간으로 공고하는 경우가 많아요.
+예비 초1~3: 무드등 · 판다 화분 · 움직이는 나무 작품
+예비 초4~6: 로봇카 코딩 주행 · IoT 스마트하우스 · AI 무인카페
+
+💾 저장해 두고, 방학 프로그램 담당자님께 보내 주세요
+📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870
+선생님 기관은 학년 구간을 어떻게 나누세요?
+
+#누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리
+
+=== 1/7(목) (스토리) ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/stories/st_0107.jpg
+---
+(스토리 — 캡션 없음)
+
+=== 1/8(금) 릴스 ===
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0108_prep.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0108_prep_cover.jpg
+---
+공부방 새 과목, 원장님이 수업 전에 준비하는 건 이것뿐이에요 🏠
+
+원장님 연수로 수업 흐름 익히기 → 수업에 맞춘 교구 받기 → 학부모 안내 1장 보내기
+완성은 아이들 손으로, IoT 스마트하우스에 불이 켜져요.
+
+📤 함께 고민 중인 원장님께 보내 주세요
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870
+원장님은 새 과목 준비에서 어떤 부분이 가장 부담되세요?
+
+#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소새과목 #방학특강
+
+=== 1/9(토) 5장 ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_1.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_2.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_3.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_4.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_5.jpg
+---
+방과후 AI 수업, AI가 대신 만들지 않게 — 아이 손으로 완성하는 4차시 📌
+
+1차시 안전·조립 → 2차시 코딩 → 3차시 센서 → 4차시 발표
+첫 차시 도구 안전 수칙, 작품 사진은 얼굴 없이 작품 중심으로.
+
+💾 저장해 두고, 방과후·늘봄 담당 선생님께 보내 주세요
+📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870
+선생님 반은 AI 수업 첫 차시를 어떻게 시작하세요?
+
+#누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리
+
+
+[페이스북] (11/28~1/9 매일)
 
 === 11/28(토) 5장 ===
 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@ff6b13bd71658d493719bfe22d9874cc90ba5406/nov/fq_1.jpg
@@ -945,6 +1042,128 @@ https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@a8722181fb71dad25ecae8
 
 #누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리
 
+=== 1/3(일) 5장 ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_1.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_2.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_3.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_4.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_5.jpg
+---
+도서관·청소년수련관 방학 프로그램, 세 가지 운영형 중 고르세요 📌
+
+토요일 4회형 — 회차마다 완성품 1개, 마지막 회차 발표
+2일 집중형 — 1일차 안전·조립·코딩 → 2일차 완성·발표·전시
+90분 1회 체험형 — 작품 하나 완성해 가져가기
+과정 이름에 미션을 붙이면 고르기 쉬워요(예: 불 켜지는 우리 집 설계단).
+
+💾 저장해 두고, 방학 프로그램 담당자님께 보내 주세요
+📞 기관·대상·희망 일정을 알려 주세요 → 010-2772-7870
+담당자님 기관은 어떤 운영형이 가장 맞으세요?
+
+#누비다AI미래교육연구소 #메이커교육 #도서관프로그램 #청소년수련관 #초등진로체험
+
+=== 1/4(월) 5장 ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0104_1.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0104_2.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0104_3.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0104_4.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0104_5.jpg
+---
+공부방 새 과목, 1월 첫 주엔 이 5가지만 하세요 📅
+
+✔ 새 과목 대상 학년 정하기
+✔ 수업 요일·시간대 정하기
+✔ 학부모 안내 문안 1장 준비
+✔ 시간표 교습시간 다시 점검
+✔ 새 과목 상담 일정 잡기
+
+💾 저장해 두고, 함께 고민 중인 원장님께 보내 주세요
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870
+원장님은 이 다섯 가지 중 어디까지 하셨어요?
+
+#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소새과목 #방학특강
+
+=== 1/5(화) 릴스 ===
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0105_grade.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0105_grade_cover.jpg
+---
+초등 코딩 몇 학년부터? 답: 손으로 만드는 메이커는 저학년부터예요 🙋
+
+부품을 맞추고 → 코드를 조금씩 바꿔 보고 → 내 손으로 움직이게.
+나이보다 '만들어 본 경험'이 먼저예요.
+
+📤 같은 고민 하는 학부모님께 보내 주세요
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870
+우리 아이는 처음 '만들기'를 몇 살에 해 봤나요?
+
+#누비다AI미래교육연구소 #메이커교육 #초등코딩 #AI교육 #부산초등
+
+=== 1/6(수) 5장 ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_1.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_2.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_3.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_4.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0106_5.jpg
+---
+늘봄학교 프로그램·겨울 과정, '예비 ○학년' 기준으로 고르는 메이커 과정 메뉴 📌
+
+1~2월 과정은 새 학년 기준 학년 구간으로 공고하는 경우가 많아요.
+예비 초1~3: 무드등 · 판다 화분 · 움직이는 나무 작품
+예비 초4~6: 로봇카 코딩 주행 · IoT 스마트하우스 · AI 무인카페
+
+💾 저장해 두고, 방학 프로그램 담당자님께 보내 주세요
+📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870
+선생님 기관은 학년 구간을 어떻게 나누세요?
+
+#누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리
+
+=== 1/7(목) 릴스 ===
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0107_robot.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0107_robot_cover.jpg
+---
+방과후 AI 수업, 화면 속 자동차 말고 손으로 만든 로봇카가 교실을 달려요 🚗
+
+부품을 조립하고 → 코드로 방향과 속도를 정하고 → 친구들과 함께 달려 봐요.
+
+📤 방과후·늘봄 담당 선생님께 보내 주세요
+📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870
+선생님 반 아이들은 어떤 순간에 가장 신나 하나요?
+
+#누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리
+
+=== 1/8(금) 릴스 ===
+영상 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0108_prep.mp4
+커버(실패 시 대체) https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0108_prep_cover.jpg
+---
+공부방 새 과목, 원장님이 수업 전에 준비하는 건 이것뿐이에요 🏠
+
+원장님 연수로 수업 흐름 익히기 → 수업에 맞춘 교구 받기 → 학부모 안내 1장 보내기
+완성은 아이들 손으로, IoT 스마트하우스에 불이 켜져요.
+
+📤 함께 고민 중인 원장님께 보내 주세요
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870
+원장님은 새 과목 준비에서 어떤 부분이 가장 부담되세요?
+
+#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소새과목 #방학특강
+
+=== 1/9(토) 5장 ===
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_1.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_2.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_3.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_4.jpg
+https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_5.jpg
+---
+방과후 AI 수업, AI가 대신 만들지 않게 — 아이 손으로 완성하는 4차시 📌
+
+1차시 안전·조립 → 2차시 코딩 → 3차시 센서 → 4차시 발표
+첫 차시 도구 안전 수칙, 작품 사진은 얼굴 없이 작품 중심으로.
+
+💾 저장해 두고, 방과후·늘봄 담당 선생님께 보내 주세요
+📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870
+선생님 반은 AI 수업 첫 차시를 어떻게 시작하세요?
+
+#누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리
+
 
 [스레드] (오늘 날짜가 여기 없으면 스레드는 건너뜀 — 다른 날은 별도 예약 작업이 올린다)
 
@@ -1201,3 +1420,71 @@ Q. 어디서? → 홈페이지 '교육기관 찾기' → 전화 상담
 
 학교(기관)·학년·희망 일정 문의 📞 010-2772-7870
 선생님 학교는 4학년 방과후를 어떤 프로그램으로 채울 계획이세요?
+
+=== 1/3(일) 이미지 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0103_1.jpg ===
+청소년수련관·도서관 방학 프로그램, 운영 방식부터 정하면 공고가 쉬워져요.
+
+토요일 4회형은 회차마다 완성품이 하나씩 생기고, 2일 집중형은 마지막 날 발표·전시로 마무리하기 좋아요.
+90분 1회 체험형은 처음 여는 기관에서 반응을 보기에 부담이 적고요.
+대상 학년군과 정원에 따라 맞는 형태가 달라지더라고요.
+
+기관·대상·희망 일정 문의 📞 010-2772-7870
+담당자님 기관은 방학 프로그램을 몇 회차로 운영하세요?
+
+=== 1/4(월) 텍스트 ===
+공부방 새 과목, 1월 첫 주에 원장님이 가장 먼저 정하시는 건 뭔가요?
+
+제가 받은 질문을 보면 순서가 갈려요.
+대상 학년부터 정하는 분, 수업 요일·시간대부터 보는 분, 학부모 안내 문안부터 쓰는 분.
+반 인원이 적으면 요일부터, 형제 수강이 많으면 학년부터 정하는 경우가 많았어요.
+
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870
+원장님은 학년·요일·안내 문안 중 무엇부터 정하세요?
+
+=== 1/5(화) 이미지 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0105_grade_cover.jpg ===
+초등 코딩 몇 학년부터 하냐는 질문, 이번 겨울방학에도 제일 많이 받았어요.
+
+저희 답은 '손으로 만드는 건 저학년부터'예요.
+부품을 맞추고, 코드를 조금 바꿔 보고, 작품이 움직이는 걸 보는 경험은 나이보다 먼저 쌓을 수 있어요.
+화면 코딩은 그다음에 붙여도 늦지 않더라고요.
+
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870
+아이가 처음 '내가 만들었다'며 보여 준 작품은 뭐였어요?
+
+=== 1/6(수) 텍스트 ===
+늘봄학교 프로그램·방과후 AI 수업, 마지막 차시에 '발표'를 넣으시나요?
+
+저희 수업에선 마지막 시간에 완성한 작품을 친구 앞에서 직접 작동시켜 보게 해요.
+저학년은 '어떻게 움직이는지' 한 문장, 고학년은 '코드를 어디서 바꿨는지'까지 말하게 하고요.
+인원이 많으면 모둠별 전시로 바꾸기도 해요.
+
+학교(기관)·학년·희망 일정 문의 📞 010-2772-7870
+선생님 반은 마지막 차시를 어떻게 마무리하세요?
+
+=== 1/7(목) 이미지 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/reels/yt0107_robot_cover.jpg ===
+방과후 AI 수업 현장에서 아이들이 제일 크게 소리 지르는 순간, 로봇카가 처음 굴러갈 때예요.
+
+조립까지는 조용하다가 코드로 방향을 바꾸는 순간부터 교실이 시끄러워져요.
+그래서 저희는 로봇카 수업에서 '달려 보는 시간'을 꼭 따로 잡아요.
+
+학교(기관)·학년·희망 일정 문의 📞 010-2772-7870
+선생님 반은 수업 중 어느 순간 아이들 반응이 가장 컸나요?
+
+=== 1/8(금) 텍스트 ===
+공부방 새 과목, 원장님 준비 시간이 얼마나 드는지가 먼저예요.
+
+답을 바꾸는 조건이 세 가지 있더라고요.
+대상 학년(저학년이면 조립 비중이 커요), 반 인원(많을수록 교구 정리 시간), 수업 요일(주 1회면 차시 연결 안내가 필요해요).
+연수로 흐름을 익히고 교구를 받아 쓰면 줄일 수 있지만, 첫 달은 원장님 손이 가는 건 맞아요.
+
+💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 010-2772-7870
+원장님 센터는 학년·인원·요일 중 뭐가 제일 빡빡하세요?
+
+=== 1/9(토) 이미지 https://cdn.jsdelivr.net/gh/adjtester24-tech/nubida-media@cac3a3539da3b4ef6e8cba0792aaeed20763c93c/daily/g0109_1.jpg ===
+방과후 AI 수업, AI 도구를 쓰는 수업부터 할지 직접 만드는 수업부터 할지 고민하시는 선생님 많으시죠.
+
+저희는 3학년 이상이면 조립 → 코딩 → 센서 → 발표 4차시로 '직접 만드는 쪽'을 먼저 해요.
+작품이 왜 그렇게 움직이는지 묻기 시작하면, 그다음 AI 이야기가 훨씬 쉬워지더라고요.
+
+학교(기관)·학년·희망 일정 문의 📞 010-2772-7870
+선생님 학교는 AI 수업을 어떤 활동으로 시작하세요?
