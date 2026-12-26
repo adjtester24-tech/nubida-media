@@ -1,0 +1,48 @@
+{
+  "id": "yt0107_robot",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "방과후 AI 수업",
+  "hook": "화면 속 자동차 말고,\n<em>손으로 만든</em> 로봇카",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cards/robotcar_run.jpg",
+      "text": "방과후 AI 수업, 교실을 달리는 로봇카",
+      "sec": 2.8,
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "부품을 하나씩 조립하고",
+      "sec": 3.0,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/pc_room.jpg",
+      "text": "코드로 방향과 속도를 정해요",
+      "sec": 3.0,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/class_robot.jpg",
+      "text": "친구들과 함께 달려 봐요",
+      "sec": 3.0,
+      "title": "수업 현장",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/robotcar_run.jpg",
+      "text": "다시, 출발!",
+      "sec": 2.6,
+      "title": "다시 보기",
+      "raw": true
+    }
+  ],
+  "end_text": "직접 만들고 코딩하는<br><em>메이커 수업 현장</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리",
+  "caption": "방과후 AI 수업, 화면 속 자동차 말고 손으로 만든 로봇카가 교실을 달려요 🚗\n\n부품을 조립하고 → 코드로 방향과 속도를 정하고 → 친구들과 함께 달려 봐요.\n\n📤 방과후·늘봄 담당 선생님께 보내 주세요\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870\n선생님 반 아이들은 어떤 순간에 가장 신나 하나요?"
+}

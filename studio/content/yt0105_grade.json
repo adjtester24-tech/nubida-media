@@ -1,0 +1,46 @@
+{
+  "id": "yt0105_grade",
+  "type": "reel",
+  "audience": "학부모",
+  "tag": "초등 코딩",
+  "hook": "몇 학년부터? 답:\n<em>손으로는 저학년부터</em>",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "초등 코딩, 손으로 만드는 건 저학년부터",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "부품을 맞추며 시작해요",
+      "sec": 3.0,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "코드를 조금씩 바꿔 보고",
+      "sec": 3.0,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_cafe.jpg",
+      "text": "내 손으로 움직이게 해요",
+      "sec": 3.0,
+      "title": "작동",
+      "raw": true
+    },
+    {
+      "photo": "assets/cafe_c.png",
+      "text": "AI 무인카페, 아이 손으로 완성!",
+      "sec": 3.0,
+      "title": "다시 보기"
+    }
+  ],
+  "end_text": "나이보다 먼저<br><em>만들어 본 경험</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #초등코딩 #AI교육 #부산초등",
+  "caption": "초등 코딩 몇 학년부터? 답: 손으로 만드는 메이커는 저학년부터예요 🙋\n\n부품을 맞추고 → 코드를 조금씩 바꿔 보고 → 내 손으로 움직이게.\n나이보다 '만들어 본 경험'이 먼저예요.\n\n📤 같은 고민 하는 학부모님께 보내 주세요\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870\n우리 아이는 처음 '만들기'를 몇 살에 해 봤나요?"
+}

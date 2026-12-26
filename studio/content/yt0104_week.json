@@ -1,0 +1,47 @@
+{
+  "id": "yt0104_week",
+  "type": "reel",
+  "audience": "원장",
+  "tag": "공부방 새 과목",
+  "hook": "새 학기 준비,\n<em>이번 주엔 이것만</em>",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "공부방 새 과목, 1월 첫 주 할 일 5개",
+      "sec": 2.8
+    },
+    {
+      "photo": "assets/cards/kids_table2.jpg",
+      "text": "대상 학년 · 수업 요일 정하기",
+      "sec": 3.2,
+      "title": "정하기",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/keyboard_parts.jpg",
+      "text": "학부모 안내 문안 1장 준비",
+      "sec": 3.2,
+      "title": "안내",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/pc_room.jpg",
+      "text": "시간표 교습시간 다시 점검",
+      "sec": 3.2,
+      "title": "점검",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table.jpg",
+      "text": "새 과목 상담 일정 잡기",
+      "sec": 3.2,
+      "title": "상담",
+      "raw": true
+    }
+  ],
+  "end_text": "3월이 편해지는<br><em>1월 첫 주 체크리스트</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소새과목 #방학특강",
+  "caption": "공부방 새 과목, 1월 첫 주엔 이 5가지만 하세요 📅\n\n✔ 새 과목 대상 학년 정하기\n✔ 수업 요일·시간대 정하기\n✔ 학부모 안내 문안 1장 준비\n✔ 시간표 교습시간 다시 점검\n✔ 새 과목 상담 일정 잡기\n\n💾 저장해 두고, 함께 고민 중인 원장님께 보내 주세요\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870\n원장님은 이 다섯 가지 중 어디까지 하셨어요?"
+}
