@@ -1,0 +1,46 @@
+{
+  "id": "yt0110_hand",
+  "type": "reel",
+  "audience": "학부모",
+  "tag": "초등 코딩",
+  "hook": "AI 영상 말고,\n<em>진짜 아이 손</em>이에요",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "초등 코딩, 아이 손으로 불을 켠 집",
+      "sec": 2.6
+    },
+    {
+      "photo": "assets/cards/hand_cafe.jpg",
+      "text": "부품을 하나씩 손으로 끼우고",
+      "sec": 2.8,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "전선을 연결하고 코드를 넣어요",
+      "sec": 2.8,
+      "title": "연결",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/wood_gear.jpg",
+      "text": "고쳐 보고, 다시 맞춰 보고",
+      "sec": 2.6,
+      "title": "다시",
+      "raw": true
+    },
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "그리고 내 손으로, 불이 켜져요",
+      "sec": 2.4,
+      "title": "완성"
+    }
+  ],
+  "end_text": "AI가 대신 만든 게 아니라<br><em>아이 손으로 완성</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #초등코딩 #AI교육 #부산초등",
+  "caption": "초등 코딩, AI 영상 아니에요 — 진짜 아이 손으로 만든 작품이에요 🙌\n\n부품을 끼우고 → 전선을 연결해 코드를 넣고 → 고쳐 보고 다시 맞춰서 → 불이 켜져요.\n화면 속 결과보다 '내 손으로 켰다'는 경험이 오래 남아요.\n\n📤 같은 고민 하는 학부모님께 보내 주세요\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870\n우리 아이는 만들기할 때 설명서부터 보나요, 손부터 움직이나요?"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "yt0113_studyroom",
+  "type": "reel",
+  "audience": "원장",
+  "tag": "공부방 수업 현장",
+  "hook": "숙제만 하는 책상 말고,\n<em>불이 켜지는 책상</em>",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "공부방 코딩 수업, 오늘은 IoT 스마트하우스",
+      "sec": 2.6
+    },
+    {
+      "photo": "assets/cards/kids_table.jpg",
+      "text": "한 테이블에서 같이 조립하고",
+      "sec": 2.8,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/keyboard_parts.jpg",
+      "text": "부품과 코드를 맞춰 보고",
+      "sec": 2.8,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_wood.jpg",
+      "text": "서로 도와 가며 완성해요",
+      "sec": 2.6,
+      "title": "함께",
+      "raw": true
+    },
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "불이 켜지면, 다 같이 와!",
+      "sec": 2.4,
+      "title": "완성"
+    }
+  ],
+  "end_text": "공부방에서 완성하는<br><em>IoT 스마트하우스</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소새과목 #방학특강",
+  "caption": "공부방 코딩 수업 현장, 숙제만 하는 책상 말고 불이 켜지는 책상 💡\n\n한 테이블에서 조립하고 → 부품과 코드를 맞춰 보고 → 서로 도와 IoT 스마트하우스를 완성해요.\n작은 공간에서도 모둠으로 할 수 있는 수업이에요.\n\n📤 함께 고민 중인 원장님께 보내 주세요\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870\n원장님 센터는 새 과목을 개인 수업·모둠 수업 중 어떻게 여세요?"
+}

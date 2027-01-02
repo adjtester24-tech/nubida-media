@@ -1,0 +1,48 @@
+{
+  "id": "yt0115_grade56",
+  "type": "reel",
+  "audience": "원장",
+  "tag": "공부방 코딩 수업",
+  "hook": "고학년 새 과목,\n<em>로봇카부터</em>",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/cards/robotcar_run.jpg",
+      "text": "공부방 코딩 수업, 고학년은 로봇카 주행",
+      "sec": 2.6,
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "부품을 조립하고",
+      "sec": 2.6,
+      "title": "조립",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/pc_room.jpg",
+      "text": "코드로 방향·속도를 정하고",
+      "sec": 2.8,
+      "title": "코딩",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/robotcars.jpg",
+      "text": "친구 로봇카와 나란히 달려요",
+      "sec": 2.6,
+      "title": "주행",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/robotcar_run.jpg",
+      "text": "다시, 출발!",
+      "sec": 2.2,
+      "title": "다시 보기",
+      "raw": true
+    }
+  ],
+  "end_text": "예비 초4~6 새 과목<br><em>로봇카 코딩 주행</em>",
+  "end_k": "💬 카카오톡 '누비다플랫폼' 검색 → 상담<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #공부방창업 #교습소새과목 #방학특강",
+  "caption": "공부방 코딩 수업, 예비 초4~6 새 과목은 로봇카 코딩 주행부터 🚗\n\n부품을 조립하고 → 코드로 방향·속도를 정하고 → 친구 로봇카와 나란히 달려요.\n고학년은 '움직이는 결과'가 보일 때 오래 가더라고요.\n\n📤 함께 고민 중인 원장님께 보내 주세요\n💬 카카오톡 '누비다플랫폼' 검색 → 상담 / 📞 010-2772-7870\n원장님 센터는 3월 새 과목을 저학년·고학년 중 어느 반부터 여세요?"
+}

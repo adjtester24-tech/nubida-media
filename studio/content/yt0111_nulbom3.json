@@ -1,0 +1,53 @@
+{
+  "id": "yt0111_nulbom3",
+  "type": "reel",
+  "audience": "교사",
+  "tag": "늘봄학교 프로그램",
+  "hook": "3월 늘봄,\n<em>50분×3차시</em>로",
+  "bgm": "bright",
+  "scenes": [
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "늘봄학교 프로그램, 3차시면 작품 하나 완성",
+      "sec": 3.2
+    },
+    {
+      "photo": "assets/cards/parts.jpg",
+      "text": "1차시 · 안전 수칙 → 조립",
+      "sec": 3.4,
+      "title": "1차시",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/hand_code.jpg",
+      "text": "2차시 · 블록 코딩으로 불빛·움직임",
+      "sec": 3.4,
+      "title": "2차시",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/class_make.jpg",
+      "text": "3차시 · 작동하고 친구 앞 발표",
+      "sec": 3.4,
+      "title": "3차시",
+      "raw": true
+    },
+    {
+      "photo": "assets/cards/kids_table2.jpg",
+      "text": "방학 중엔 오전형으로 이어서",
+      "sec": 3.2,
+      "title": "방학형",
+      "raw": true
+    },
+    {
+      "photo": "assets/iothouse_c.png",
+      "text": "계획서에 그대로 옮겨 쓰세요",
+      "sec": 2.8,
+      "title": "다시 보기"
+    }
+  ],
+  "end_text": "주 1회 50분 × 3차시<br><em>늘봄 메이커 구성표</em>",
+  "end_k": "📮 학교(기관)·학년·희망 일정을 알려 주세요<br>📞 010-2772-7870",
+  "tags": "#누비다AI미래교육연구소 #메이커교육 #늘봄학교프로그램 #방과후AI수업 #메이커동아리",
+  "caption": "늘봄학교 프로그램, 3월 운영분을 12월에 정하는 학교도 있어요 — 주 1회 50분×3차시 메이커 구성표 📌 (2027학년도 기준)\n\n1차시 조립 → 2차시 코딩 → 3차시 작동·발표\n방학 중 오전형은 같은 3단계를 오전 시간에 이어서 운영해요.\n\n💾 저장해 두고, 방과후·늘봄 담당 선생님께 보내 주세요\n📞 학교(기관)·학년(대상)·희망 일정을 알려 주세요 → 010-2772-7870\n선생님 학교는 늘봄 프로그램을 주 1회형·방학 오전형 중 어떤 형태로 운영하세요?"
+}
